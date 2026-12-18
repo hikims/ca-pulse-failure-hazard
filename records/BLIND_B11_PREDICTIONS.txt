@@ -1,0 +1,17 @@
+# beta = 11 blind predictions, written 2026-12-16 19:39 before any beta-11 SPDE run
+# own fold (simulator, hscheme 2, fine grid) = 15.369185; g(fold) = 0.7373; S_eff(0) = 4.2510; kappa(branch fit) in frozen_compare.branch
+# rule: frozen_compare.py fixed rule; data rule: t0 = 50, early <= 19, pooled ratio; seed 4, nrep 192, Tmax 1500
+# success criterion (near): pooled SPDE/model over near points within [0.90, 1.10] and 95% interval containing 1 or within 0.05 of it
+# far points: SPDE rate expected between the two columns (S_eff rule, S = S_eff(0) const)
+# rho mu alpha hazard_Seff hazard_Sconst kind
+10000 0.009190 15.378375 1.5001e-03 1.7666e-03 near
+10000 0.012086 15.381271 4.0003e-04 4.8915e-04 near
+10000 0.014723 15.383908 9.9983e-05 1.2684e-04 near
+30000 0.004047 15.373232 1.4997e-03 1.6650e-03 near
+30000 0.005512 15.374697 3.9992e-04 4.5506e-04 near
+30000 0.006827 15.376012 1.0006e-04 1.1654e-04 near
+100000 0.001607 15.370792 1.5000e-03 1.5992e-03 near
+100000 0.002304 15.371489 4.0008e-04 4.3339e-04 near
+100000 0.002919 15.372104 1.0004e-04 1.0997e-04 near
+3000 0.024068 15.393253 1.0000e-03 1.3345e-03 far
+3000 0.031104 15.400289 1.9999e-04 2.8768e-04 far

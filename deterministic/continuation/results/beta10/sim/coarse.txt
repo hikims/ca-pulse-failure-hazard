@@ -1,0 +1,3 @@
+pert=-0.05 down 1.0
+pert=0 down 2.0
+pert=0.05 up 1.0

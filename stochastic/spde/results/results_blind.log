@@ -1,0 +1,12 @@
+beta=11 mu=0.009190 rpred=1.5001e-03 prof_c=1.369 alpha=15.3784 rho=10000 nrep=192 failures=171 exposure=113277.0 rate=1.5096e-03 Crest=0.01585 Hrest=0.99821 c0=1.3690
+beta=11 mu=0.012086 rpred=4.0003e-04 prof_c=1.379 alpha=15.3813 rho=10000 nrep=192 failures=98 exposure=205333.0 rate=4.7727e-04 Crest=0.01585 Hrest=0.99821 c0=1.3790
+beta=11 mu=0.014723 rpred=9.9983e-05 prof_c=1.379 alpha=15.3839 rho=10000 nrep=192 failures=26 exposure=267785.0 rate=9.7093e-05 Crest=0.01585 Hrest=0.99821 c0=1.3790
+beta=11 mu=0.004047 rpred=1.4997e-03 prof_c=1.349 alpha=15.3732 rho=30000 nrep=192 failures=173 exposure=108739.0 rate=1.5910e-03 Crest=0.01585 Hrest=0.99821 c0=1.3490
+beta=11 mu=0.005512 rpred=3.9992e-04 prof_c=1.359 alpha=15.3747 rho=30000 nrep=192 failures=86 exposure=219800.0 rate=3.9126e-04 Crest=0.01585 Hrest=0.99821 c0=1.3590
+beta=11 mu=0.006827 rpred=1.0006e-04 prof_c=1.359 alpha=15.376 rho=30000 nrep=192 failures=28 exposure=267528.0 rate=1.0466e-04 Crest=0.01585 Hrest=0.99821 c0=1.3590
+beta=11 mu=0.001607 rpred=1.5000e-03 prof_c=1.349 alpha=15.3708 rho=100000 nrep=192 failures=173 exposure=115715.0 rate=1.4951e-03 Crest=0.01585 Hrest=0.99821 c0=1.3490
+beta=11 mu=0.002304 rpred=4.0008e-04 prof_c=1.349 alpha=15.3715 rho=100000 nrep=192 failures=91 exposure=211481.0 rate=4.3030e-04 Crest=0.01585 Hrest=0.99821 c0=1.3490
+beta=11 mu=0.002919 rpred=1.0004e-04 prof_c=1.349 alpha=15.3721 rho=100000 nrep=192 failures=28 exposure=268714.0 rate=1.0420e-04 Crest=0.01585 Hrest=0.99821 c0=1.3490
+beta=11 mu=0.024068 rpred=1.0000e-03 prof_c=1.399 alpha=15.3933 rho=3000 nrep=192 failures=160 exposure=139678.0 rate=1.1455e-03 Crest=0.01586 Hrest=0.99820 c0=1.3990
+beta=11 mu=0.031104 rpred=1.9999e-04 prof_c=1.419 alpha=15.4003 rho=3000 nrep=192 failures=52 exposure=248962.0 rate=2.0887e-04 Crest=0.01586 Hrest=0.99820 c0=1.4190
+done

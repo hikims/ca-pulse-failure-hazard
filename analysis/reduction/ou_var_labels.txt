@@ -1,0 +1,6 @@
+mask xi<-1.0
+mask xi<0.0
+mask xi<1.0
+mask xi<2.0
+mask xi<3.0
+mask xi<5.0

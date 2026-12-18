@@ -1,0 +1,26 @@
+blind_b11 ../../deterministic/continuation/results/beta11/prof 1.2737 15.378375 10000 11 501
+blind_b11 ../../deterministic/continuation/results/beta11/prof 1.2737 15.378375 10000 11 502
+blind_b11 ../../deterministic/continuation/results/beta11/prof 1.2737 15.378375 10000 11 503
+blind_b11 ../../deterministic/continuation/results/beta11/prof 1.2737 15.370792 100000 11 601
+blind_b11 ../../deterministic/continuation/results/beta11/prof 1.2737 15.370792 100000 11 602
+blind_b11 ../../deterministic/continuation/results/beta11/prof 1.2737 15.370792 100000 11 603
+conv_base ../../deterministic/continuation/results/beta10/prof 1.245 14.088258 100000 10 101
+conv_dt ../../deterministic/continuation/results/beta10/prof 1.245 14.084692 100000 10 201 dt=0.0025
+conv_dx ../../deterministic/continuation/results/beta10/prof_dx=0.025_L=300 1.245 14.087898 100000 10 301
+conv_L ../../deterministic/continuation/results/beta10/prof_dx=0.05_L=600 1.245 14.088258 100000 10 401
+conv_base ../../deterministic/continuation/results/beta10/prof 1.245 14.088258 100000 10 102
+conv_dt ../../deterministic/continuation/results/beta10/prof 1.245 14.084692 100000 10 202 dt=0.0025
+conv_dx ../../deterministic/continuation/results/beta10/prof_dx=0.025_L=300 1.245 14.087898 100000 10 302
+conv_L ../../deterministic/continuation/results/beta10/prof_dx=0.05_L=600 1.245 14.088258 100000 10 402
+conv_base ../../deterministic/continuation/results/beta10/prof 1.245 14.088258 100000 10 103
+conv_dt ../../deterministic/continuation/results/beta10/prof 1.245 14.084692 100000 10 203 dt=0.0025
+conv_dx ../../deterministic/continuation/results/beta10/prof_dx=0.025_L=300 1.245 14.087898 100000 10 303
+conv_L ../../deterministic/continuation/results/beta10/prof_dx=0.05_L=600 1.245 14.088258 100000 10 403
+conv_base ../../deterministic/continuation/results/beta10/prof 1.245 14.088258 100000 10 104
+conv_dt ../../deterministic/continuation/results/beta10/prof 1.245 14.084692 100000 10 204 dt=0.0025
+conv_dx ../../deterministic/continuation/results/beta10/prof_dx=0.025_L=300 1.245 14.087898 100000 10 304
+conv_L ../../deterministic/continuation/results/beta10/prof_dx=0.05_L=600 1.245 14.088258 100000 10 404
+conv_base ../../deterministic/continuation/results/beta10/prof 1.245 14.095170 10000 10 105
+conv_dt ../../deterministic/continuation/results/beta10/prof 1.245 14.091604 10000 10 205 dt=0.0025
+conv_dx ../../deterministic/continuation/results/beta10/prof_dx=0.025_L=300 1.245 14.094810 10000 10 305
+conv_L ../../deterministic/continuation/results/beta10/prof_dx=0.05_L=600 1.245 14.095170 10000 10 405

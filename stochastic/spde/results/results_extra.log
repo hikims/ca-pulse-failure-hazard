@@ -1,0 +1,27 @@
+batch=blind_b11 seed=501 prof_c=1.369 alpha=15.3784 rho=10000 nrep=192 failures=178 exposure=109274.0 rate=1.6289e-03 Crest=0.01585 Hrest=0.99821 c0=1.3690
+batch=blind_b11 seed=502 prof_c=1.369 alpha=15.3784 rho=10000 nrep=192 failures=167 exposure=124689.0 rate=1.3393e-03 Crest=0.01585 Hrest=0.99821 c0=1.3690
+batch=blind_b11 seed=503 prof_c=1.369 alpha=15.3784 rho=10000 nrep=192 failures=171 exposure=115428.0 rate=1.4814e-03 Crest=0.01585 Hrest=0.99821 c0=1.3690
+batch=blind_b11 seed=601 prof_c=1.349 alpha=15.3708 rho=100000 nrep=192 failures=165 exposure=126938.0 rate=1.2998e-03 Crest=0.01585 Hrest=0.99821 c0=1.3490
+batch=blind_b11 seed=602 prof_c=1.349 alpha=15.3708 rho=100000 nrep=192 failures=175 exposure=108465.0 rate=1.6134e-03 Crest=0.01585 Hrest=0.99821 c0=1.3490
+batch=blind_b11 seed=603 prof_c=1.349 alpha=15.3708 rho=100000 nrep=192 failures=163 exposure=132622.0 rate=1.2291e-03 Crest=0.01585 Hrest=0.99821 c0=1.3490
+batch=conv_base seed=101 prof_c=1.317 alpha=14.0883 rho=100000 nrep=192 failures=172 exposure=113825.0 rate=1.5111e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+batch=conv_dt seed=201 prof_c=1.297 alpha=14.0847 rho=100000 nrep=192 failures=170 exposure=124145.0 rate=1.3694e-03 Crest=0.01670 Hrest=0.99801 c0=1.2970
+batch=conv_dx seed=301 prof_c=1.30816667 alpha=14.0879 rho=100000 nrep=192 failures=170 exposure=123854.0 rate=1.3726e-03 Crest=0.01671 Hrest=0.99801 c0=1.3082
+batch=conv_L seed=401 prof_c=1.317 alpha=14.0883 rho=100000 nrep=192 failures=176 exposure=107537.0 rate=1.6366e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+batch=conv_base seed=102 prof_c=1.317 alpha=14.0883 rho=100000 nrep=192 failures=166 exposure=118327.0 rate=1.4029e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+batch=conv_dt seed=202 prof_c=1.297 alpha=14.0847 rho=100000 nrep=192 failures=168 exposure=133637.0 rate=1.2571e-03 Crest=0.01670 Hrest=0.99801 c0=1.2970
+batch=conv_dx seed=302 prof_c=1.30816667 alpha=14.0879 rho=100000 nrep=192 failures=173 exposure=120457.0 rate=1.4362e-03 Crest=0.01671 Hrest=0.99801 c0=1.3082
+batch=conv_L seed=402 prof_c=1.317 alpha=14.0883 rho=100000 nrep=192 failures=167 exposure=126785.0 rate=1.3172e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+batch=conv_base seed=103 prof_c=1.317 alpha=14.0883 rho=100000 nrep=192 failures=165 exposure=123037.0 rate=1.3411e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+batch=conv_dt seed=203 prof_c=1.297 alpha=14.0847 rho=100000 nrep=192 failures=173 exposure=119892.0 rate=1.4430e-03 Crest=0.01670 Hrest=0.99801 c0=1.2970
+batch=conv_dx seed=303 prof_c=1.30816667 alpha=14.0879 rho=100000 nrep=192 failures=163 exposure=139657.0 rate=1.1671e-03 Crest=0.01671 Hrest=0.99801 c0=1.3082
+batch=conv_L seed=403 prof_c=1.317 alpha=14.0883 rho=100000 nrep=192 failures=174 exposure=124899.0 rate=1.3931e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+batch=conv_base seed=104 prof_c=1.317 alpha=14.0883 rho=100000 nrep=192 failures=170 exposure=122901.0 rate=1.3832e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+batch=conv_dt seed=204 prof_c=1.297 alpha=14.0847 rho=100000 nrep=192 failures=173 exposure=123478.0 rate=1.4011e-03 Crest=0.01670 Hrest=0.99801 c0=1.2970
+batch=conv_dx seed=304 prof_c=1.30816667 alpha=14.0879 rho=100000 nrep=192 failures=172 exposure=117674.0 rate=1.4617e-03 Crest=0.01671 Hrest=0.99801 c0=1.3082
+batch=conv_L seed=404 prof_c=1.317 alpha=14.0883 rho=100000 nrep=192 failures=168 exposure=129432.0 rate=1.2980e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+batch=conv_base seed=105 prof_c=1.337 alpha=14.0952 rho=10000 nrep=192 failures=179 exposure=110641.0 rate=1.6178e-03 Crest=0.01671 Hrest=0.99801 c0=1.3370
+batch=conv_dt seed=205 prof_c=1.327 alpha=14.0916 rho=10000 nrep=192 failures=174 exposure=110921.0 rate=1.5687e-03 Crest=0.01671 Hrest=0.99801 c0=1.3270
+batch=conv_dx seed=305 prof_c=1.33816667 alpha=14.0948 rho=10000 nrep=192 failures=178 exposure=107622.0 rate=1.6539e-03 Crest=0.01671 Hrest=0.99801 c0=1.3382
+batch=conv_L seed=405 prof_c=1.337 alpha=14.0952 rho=10000 nrep=192 failures=176 exposure=121116.0 rate=1.4532e-03 Crest=0.01671 Hrest=0.99801 c0=1.3370
+done

@@ -1,0 +1,44 @@
+Second model (Atri et al. 1993): analysis of the 20 noisy ensembles by the rules fixed beforehand
+(records/ATRI_ANALYSIS_RULES.txt) against the predictions fixed beforehand (records/ATRI_PREDICTIONS.txt, derived
+table with the constant-S closure in records/ATRI_PRED_TABLE.txt).
+
+  1. per point: early failures, late failures n and exposure E after t0 = 50 s (T = 1500 s), rate n / E with exact
+     Poisson limits, ratio to the prediction;
+  2. pooled ratios near (rho >= 1e4) and far (rho <= 4e3) with 95 % profile-likelihood intervals; success criterion;
+  3. constant hazard: common ratio theta of the hazards in [775, 1500) and [50, 775) (as hazard_constancy.py);
+  4. exponent: Poisson maximum-likelihood fit of ln r = c0 + c1 ln rho - b rho mu^p over all points, profile in p
+     (descriptive only, as in the paper's Section on the 3/2 law).
+
+usage: python3 atri_analyse.py -> audit/atri_analyse.txt (rep files in ../../stochastic/spde/results/atri)
+
+20 ensembles read
+rho mu r_pred r_const early n E r_sim [95 %] r_sim/r_pred
+   2000 0.005760 3.005e-03 2.880e-03  17  166     79765 2.081e-03 [1.78e-03, 2.42e-03] 0.692
+   2000 0.007990 8.150e-04 7.560e-04   4   99    191906 5.159e-04 [4.19e-04, 6.28e-04] 0.633
+   2000 0.009900 2.208e-04 1.965e-04   0   28    261023 1.073e-04 [7.13e-05, 1.55e-04] 0.486
+   2000 0.011610 5.994e-05 5.079e-05   1    6    274229 2.188e-05 [8.03e-06, 4.76e-05] 0.365
+   4000 0.003340 3.011e-03 2.926e-03  15  166     88168 1.883e-03 [1.61e-03, 2.19e-03] 0.625
+   4000 0.004790 8.130e-04 7.750e-04   1  101    189038 5.343e-04 [4.35e-04, 6.49e-04] 0.657
+   4000 0.006010 2.205e-04 2.053e-04   0   42    244029 1.721e-04 [1.24e-04, 2.33e-04] 0.781
+   4000 0.007090 6.006e-05 5.444e-05   0   15    266523 5.628e-05 [3.15e-05, 9.28e-05] 0.937
+  10000 0.001600 3.014e-03 2.961e-03   5  181     76399 2.369e-03 [2.04e-03, 2.74e-03] 0.786
+  10000 0.002420 8.212e-04 7.982e-04   1  112    179987 6.223e-04 [5.12e-04, 7.49e-04] 0.758
+  10000 0.003110 2.199e-04 2.109e-04   0   39    247075 1.578e-04 [1.12e-04, 2.16e-04] 0.718
+  10000 0.003710 5.964e-05 5.638e-05   0   13    267500 4.860e-05 [2.59e-05, 8.31e-05] 0.815
+  30000 0.000640 3.002e-03 2.973e-03   4  185     67475 2.742e-03 [2.36e-03, 3.17e-03] 0.913
+  30000 0.001060 8.188e-04 8.061e-04   1  129    167506 7.701e-04 [6.43e-04, 9.15e-04] 0.941
+  30000 0.001400 2.250e-04 2.201e-04   0   38    247676 1.534e-04 [1.09e-04, 2.11e-04] 0.682
+  30000 0.001700 6.038e-05 5.863e-05   0    9    273875 3.286e-05 [1.50e-05, 6.24e-05] 0.544
+ 100000 0.000220 2.958e-03 2.942e-03   4  184     70993 2.592e-03 [2.23e-03, 2.99e-03] 0.876
+ 100000 0.000420 8.262e-04 8.192e-04   0  138    158964 8.681e-04 [7.29e-04, 1.03e-03] 1.051
+ 100000 0.000580 2.293e-04 2.267e-04   0   54    238392 2.265e-04 [1.70e-04, 2.96e-04] 0.988
+ 100000 0.000720 6.149e-05 6.056e-05   0   13    268808 4.836e-05 [2.58e-05, 8.27e-05] 0.787
+near: 12 points, n = 1095, pooled ratio 0.860 [0.810, 0.912]; with constant S_eff 0.874 [0.823, 0.927]; criterion NOT MET
+far: 8 points, n = 623, pooled ratio 0.650 [0.600, 0.702]; with constant S_eff 0.685 [0.633, 0.740]
+  rho 2000: pooled ratio 0.636 [0.567, 0.711], n = 299
+  rho 4000: pooled ratio 0.663 [0.593, 0.737], n = 324
+  rho 10000: pooled ratio 0.770 [0.691, 0.854], n = 345
+  rho 30000: pooled ratio 0.876 [0.789, 0.970], n = 361
+  rho 100000: pooled ratio 0.943 [0.852, 1.040], n = 389
+constant hazard: 18 ensembles, 1703 late failures; hazard ratio [775,1500) / [50,775) = 0.983 [0.879, 1.098]
+exponent (Poisson ML, 20 points): p = 1.518 [1.48, 1.55]; b = 2.696 (K = 2.703 for comparison)

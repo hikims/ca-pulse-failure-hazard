@@ -1,0 +1,14 @@
+# beta = 10, epsH = 1500 blind predictions, written 2026-12-17 17:00 before any epsH = 1500 failure run
+# own fold (simulator, hscheme 2, fine grid) = 13.613053; Newton fold 13.606827, c* = 1.1193; g(0) = 0.5707; S_eff(0) = 2.1708; kappa (branch fit) = 2.309
+# rule: adopted predictor (s0branch_eps1500.txt, absorbing point -0.5); data rule: t0 = 50, early <= 19, pooled ratio; nrep 192, Tmax 1500, hscheme 1; seeds in ../code/s01_spde/blind_eps1500_jobs.txt
+# success criterion (near): pooled SPDE/model over the six near points within [0.90, 1.10] and its 95% interval containing 1 or within 0.05 of it
+# far points (expectation, not a pass criterion): from beta 9-12 the far-side SPDE rate exceeds the S_eff rule by about 25-40 %, so SPDE/model in [1.1, 1.5]; the S = S_eff(0) column is given for reference
+# rho mu alpha hazard_Seff hazard_Sconst kind
+10000 0.006569 13.619622 1.4998e-03 1.7511e-03 near
+10000 0.008937 13.621990 3.9996e-04 4.8528e-04 near
+30000 0.002848 13.615901 1.5002e-03 1.6562e-03 near
+30000 0.004051 13.617104 4.0011e-04 4.5324e-04 near
+100000 0.001104 13.614157 1.4997e-03 1.5932e-03 near
+100000 0.001680 13.614733 3.9964e-04 4.3179e-04 near
+3000 0.017606 13.630659 1.0000e-03 1.3143e-03 far
+3000 0.023309 13.636362 2.0000e-04 2.8333e-04 far

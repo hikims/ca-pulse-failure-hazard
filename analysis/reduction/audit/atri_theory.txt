@@ -1,0 +1,37 @@
+Second model (Atri et al. 1993): predicted failure rates by the unchanged Algorithm (principal eigenvalue of the
+1-D generator with the computed branch drift, S_eff(q) and g(0)), with mu = alpha - alpha_sim, alpha_sim = the
+simulator's own fold at dt = 0.005 (atri_fold_fit.py). Only the absorbing point differs from the first model: the
+computed slow branch of this model ends at q = -0.254 (smaller slow pulses have no half-peak position), so it is
+placed at q_a = -0.24, and the reflecting boundary sits 0.3 above the fast pulse as before. Because q_a is close to
+the slow pulse when mu is large (q_a -0.20 instead of -0.24 changes ln r by 0.04 at rho 3e3, mu 0.009, and by 0.28 at
+rho 1e3, mu 0.018), the design keeps mu <= 0.012 and rho >= 2e3.
+
+  python3 atri_predict.py design  -> chooses the simulation points (predicted rates 5e-5 .. 5e-3 per s) and writes
+                                     ../../records/ATRI_PREDICTIONS.txt and ../../stochastic/spde/atri_jobs.txt (BEFORE any noisy run)
+  python3 atri_predict.py check   -> sensitivity of the predictions to the grid and the boundaries
+  python3 atri_predict.py theory  -> d ln r / d mu at the design points (full predictor and Kramers), the time step
+                                     for a 10 % rate error from the fold shift (c1 = -0.0276), the rate factor from
+                                     using the continued fold, and the fold part of the numerical budget (+-2e-5)
+                                     -> audit/atri_theory.txt
+
+c1 -0.0276, alpha_sim 4.542082, continued (Newton) fold 4.542194, offset -1.12e-04
+rho    2000 mu 0.005760 X  2.36: s_mu   -530.8 (Kramers   -528.6); dt for 10 % 6.83e-03; ln factor with the continued fold +0.059; fold part of the budget 0.0106
+rho    2000 mu 0.007990 X  3.86: s_mu   -639.3 (Kramers   -662.3); dt for 10 % 5.67e-03; ln factor with the continued fold +0.071; fold part of the budget 0.0128
+rho    2000 mu 0.009900 X  5.33: s_mu   -726.8 (Kramers   -756.3); dt for 10 % 4.99e-03; ln factor with the continued fold +0.081; fold part of the budget 0.0145
+rho    2000 mu 0.011610 X  6.76: s_mu   -797.0 (Kramers   -830.7); dt for 10 % 4.55e-03; ln factor with the continued fold +0.089; fold part of the budget 0.0159
+rho    4000 mu 0.003340 X  2.09: s_mu   -812.3 (Kramers   -787.6); dt for 10 % 4.46e-03; ln factor with the continued fold +0.090; fold part of the budget 0.0163
+rho    4000 mu 0.004790 X  3.58: s_mu   -994.4 (Kramers  -1018.1); dt for 10 % 3.64e-03; ln factor with the continued fold +0.111; fold part of the budget 0.0199
+rho    4000 mu 0.006010 X  5.04: s_mu  -1143.0 (Kramers  -1174.1); dt for 10 % 3.17e-03; ln factor with the continued fold +0.127; fold part of the budget 0.0229
+rho    4000 mu 0.007090 X  6.45: s_mu  -1263.3 (Kramers  -1295.1); dt for 10 % 2.87e-03; ln factor with the continued fold +0.141; fold part of the budget 0.0253
+rho   10000 mu 0.001600 X  1.73: s_mu  -1412.9 (Kramers  -1309.3); dt for 10 % 2.56e-03; ln factor with the continued fold +0.156; fold part of the budget 0.0283
+rho   10000 mu 0.002420 X  3.22: s_mu  -1761.8 (Kramers  -1788.0); dt for 10 % 2.06e-03; ln factor with the continued fold +0.195; fold part of the budget 0.0353
+rho   10000 mu 0.003110 X  4.69: s_mu  -2054.9 (Kramers  -2100.4); dt for 10 % 1.76e-03; ln factor with the continued fold +0.228; fold part of the budget 0.0412
+rho   10000 mu 0.003710 X  6.11: s_mu  -2290.9 (Kramers  -2334.9); dt for 10 % 1.58e-03; ln factor with the continued fold +0.254; fold part of the budget 0.0459
+rho   30000 mu 0.000640 X  1.31: s_mu  -2722.8 (Kramers  -2296.0); dt for 10 % 1.33e-03; ln factor with the continued fold +0.295; fold part of the budget 0.0548
+rho   30000 mu 0.001060 X  2.80: s_mu  -3479.6 (Kramers  -3488.5); dt for 10 % 1.04e-03; ln factor with the continued fold +0.378; fold part of the budget 0.0700
+rho   30000 mu 0.001400 X  4.25: s_mu  -4116.3 (Kramers  -4194.1); dt for 10 % 8.80e-04; ln factor with the continued fold +0.449; fold part of the budget 0.0827
+rho   30000 mu 0.001700 X  5.68: s_mu  -4644.8 (Kramers  -4721.1); dt for 10 % 7.80e-04; ln factor with the continued fold +0.510; fold part of the budget 0.0932
+rho  100000 mu 0.000220 X  0.88: s_mu  -5545.4 (Kramers  -3741.2); dt for 10 % 6.53e-04; ln factor with the continued fold +0.575; fold part of the budget 0.1125
+rho  100000 mu 0.000420 X  2.33: s_mu  -7259.3 (Kramers  -7119.0); dt for 10 % 4.99e-04; ln factor with the continued fold +0.756; fold part of the budget 0.1471
+rho  100000 mu 0.000580 X  3.78: s_mu  -8762.2 (Kramers  -8902.7); dt for 10 % 4.14e-04; ln factor with the continued fold +0.922; fold part of the budget 0.1771
+rho  100000 mu 0.000720 X  5.22: s_mu -10026.7 (Kramers -10185.2); dt for 10 % 3.61e-04; ln factor with the continued fold +1.067; fold part of the budget 0.2023

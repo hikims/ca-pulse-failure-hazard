@@ -1,0 +1,11 @@
+base fold=14.086803 rho= 100000 mu=0.001455 n= 165 rate=1.293e-03 model=1.499e-03 SPDE/model=0.862 [0.74-1.00]
+base fold=14.086803 rho=  10000 mu=0.008367 n= 163 rate=1.657e-03 model=1.500e-03 SPDE/model=1.104 [0.94-1.29]
+dt   fold=14.083237 rho= 100000 mu=0.001455 n= 176 rate=1.674e-03 model=1.499e-03 SPDE/model=1.117 [0.96-1.29] | rate / base rate 1.295 (1 sigma 0.108)
+dt   fold=14.083237 rho=  10000 mu=0.008367 n= 168 rate=1.759e-03 model=1.500e-03 SPDE/model=1.173 [1.00-1.36] | rate / base rate 1.062 (1 sigma 0.110)
+dx   fold=14.086443 rho= 100000 mu=0.001455 n= 174 rate=1.548e-03 model=1.499e-03 SPDE/model=1.033 [0.89-1.20] | rate / base rate 1.197 (1 sigma 0.109)
+dx   fold=14.086443 rho=  10000 mu=0.008367 n= 171 rate=1.585e-03 model=1.500e-03 SPDE/model=1.057 [0.90-1.23] | rate / base rate 0.957 (1 sigma 0.109)
+L    fold=14.086803 rho= 100000 mu=0.001455 n= 177 rate=1.640e-03 model=1.499e-03 SPDE/model=1.094 [0.94-1.27] | rate / base rate 1.269 (1 sigma 0.108)
+L    fold=14.086803 rho=  10000 mu=0.008367 n= 172 rate=1.875e-03 model=1.500e-03 SPDE/model=1.250 [1.07-1.45] | rate / base rate 1.132 (1 sigma 0.109)
+# note: each run has 192 trajectories and most fail within T = 1500 at a hazard of 1.5e-3, so n is capped near 170;
+# the planned 300-500 failures per condition were NOT reached (1 sigma of a rate ratio about 0.11).
+# mean SPDE/model over the 8 runs = 1.087

@@ -1,0 +1,21 @@
+batch=conv_dt2 seed=701 prof_c=1.287 alpha=14.0829 rho=100000 nrep=192 failures=175 exposure=114160.0 rate=1.5329e-03 Crest=0.01670 Hrest=0.99801 c0=1.2870
+batch=conv_dt2 seed=721 prof_c=1.317 alpha=14.0898 rho=10000 nrep=192 failures=182 exposure=110135.0 rate=1.6525e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+batch=conv_dt2 seed=702 prof_c=1.287 alpha=14.0829 rho=100000 nrep=192 failures=164 exposure=124894.0 rate=1.3131e-03 Crest=0.01670 Hrest=0.99801 c0=1.2870
+batch=conv_dt2 seed=722 prof_c=1.317 alpha=14.0898 rho=10000 nrep=192 failures=171 exposure=109208.0 rate=1.5658e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+batch=conv_dt2 seed=703 prof_c=1.287 alpha=14.0829 rho=100000 nrep=192 failures=169 exposure=129503.0 rate=1.3050e-03 Crest=0.01670 Hrest=0.99801 c0=1.2870
+batch=conv_dt2 seed=723 prof_c=1.317 alpha=14.0898 rho=10000 nrep=192 failures=168 exposure=108788.0 rate=1.5443e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+batch=conv_dt2 seed=704 prof_c=1.287 alpha=14.0829 rho=100000 nrep=192 failures=170 exposure=116665.0 rate=1.4572e-03 Crest=0.01670 Hrest=0.99801 c0=1.2870
+batch=conv_dt2 seed=724 prof_c=1.317 alpha=14.0898 rho=10000 nrep=192 failures=176 exposure=105372.0 rate=1.6703e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+batch=conv_dt2 seed=705 prof_c=1.287 alpha=14.0829 rho=100000 nrep=192 failures=179 exposure=114649.0 rate=1.5613e-03 Crest=0.01670 Hrest=0.99801 c0=1.2870
+batch=conv_dt2 seed=725 prof_c=1.317 alpha=14.0898 rho=10000 nrep=192 failures=173 exposure=119685.0 rate=1.4455e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+batch=conv_dt2 seed=706 prof_c=1.287 alpha=14.0829 rho=100000 nrep=192 failures=179 exposure=110367.0 rate=1.6219e-03 Crest=0.01670 Hrest=0.99801 c0=1.2870
+batch=conv_dt2 seed=726 prof_c=1.317 alpha=14.0898 rho=10000 nrep=192 failures=174 exposure=114684.0 rate=1.5172e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+batch=conv_dt2 seed=707 prof_c=1.287 alpha=14.0829 rho=100000 nrep=192 failures=171 exposure=128497.0 rate=1.3308e-03 Crest=0.01670 Hrest=0.99801 c0=1.2870
+batch=conv_dt2 seed=727 prof_c=1.317 alpha=14.0898 rho=10000 nrep=192 failures=179 exposure=103405.0 rate=1.7311e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+batch=conv_dt2 seed=708 prof_c=1.287 alpha=14.0829 rho=100000 nrep=192 failures=174 exposure=114470.0 rate=1.5200e-03 Crest=0.01670 Hrest=0.99801 c0=1.2870
+batch=conv_dt2 seed=728 prof_c=1.317 alpha=14.0898 rho=10000 nrep=192 failures=170 exposure=121326.0 rate=1.4012e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+batch=conv_dt2 seed=709 prof_c=1.287 alpha=14.0829 rho=100000 nrep=192 failures=179 exposure=110435.0 rate=1.6209e-03 Crest=0.01670 Hrest=0.99801 c0=1.2870
+batch=conv_dt2 seed=729 prof_c=1.317 alpha=14.0898 rho=10000 nrep=192 failures=176 exposure=114841.0 rate=1.5326e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+batch=conv_dt2 seed=710 prof_c=1.287 alpha=14.0829 rho=100000 nrep=192 failures=176 exposure=119681.0 rate=1.4706e-03 Crest=0.01670 Hrest=0.99801 c0=1.2870
+batch=conv_dt2 seed=730 prof_c=1.317 alpha=14.0898 rho=10000 nrep=192 failures=176 exposure=110249.0 rate=1.5964e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+done

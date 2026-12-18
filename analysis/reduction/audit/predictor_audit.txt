@@ -1,0 +1,100 @@
+Part 1: variants of the first version
+beta 9: 25 ensembles, 1780 late failures; unstable root q_u from -0.175 to -0.022
+  first      near 1.053 [0.988, 1.121]  far 1.258 [1.173, 1.346]
+  N8000      near 1.053 [0.988, 1.121]  far 1.258 [1.173, 1.346]  | largest rate change near  -0.003 %, far  -0.000 %
+  ql-0.4     near 1.053 [0.988, 1.121]  far 1.269 [1.184, 1.359]  | largest rate change near  +0.001 %, far  -2.948 %
+  ql-0.5     near 1.053 [0.988, 1.121]  far 1.269 [1.184, 1.359]  | largest rate change near  +0.003 %, far  -2.965 %
+  top0.2     near 1.053 [0.988, 1.121]  far 1.258 [1.173, 1.346]  | largest rate change near  -0.001 %, far  -0.000 %
+  top0.45    near 1.053 [0.988, 1.121]  far 1.258 [1.173, 1.346]  | largest rate change near  +0.002 %, far  +0.000 %
+  ext        near 1.053 [0.988, 1.121]  far 1.270 [1.185, 1.360]  | largest rate change near  +0.006 %, far  -3.239 %
+  ext-rand2  near 1.053 [0.988, 1.121]  far 1.270 [1.185, 1.360]  | largest rate change near  +0.003 %, far  -3.222 %
+  adopted    near 1.053 [0.988, 1.121]  far 1.270 [1.185, 1.360]  | largest rate change near  +0.003 %, far  -3.224 %
+  fold+2e-5  near 1.027 [0.964, 1.094]  far 1.253 [1.169, 1.341]  | largest rate change near  +6.080 %, far  +0.650 %
+  fold-2e-5  near 1.079 [1.012, 1.148]  far 1.262 [1.177, 1.351]  | largest rate change near  -5.758 %, far  -0.646 %
+beta 10: 74 ensembles, 2463 late failures; unstable root q_u from -0.283 to -0.016
+  first      near 1.039 [0.985, 1.094]  far 1.372 [1.291, 1.457]
+  N8000      near 1.039 [0.985, 1.094]  far 1.372 [1.291, 1.457]  | largest rate change near  -0.004 %, far  +0.004 %
+  ql-0.4     near 1.039 [0.985, 1.094]  far 1.395 [1.313, 1.481]  | largest rate change near  +0.002 %, far -13.218 %
+  ql-0.5     near 1.039 [0.985, 1.094]  far 1.395 [1.313, 1.481]  | largest rate change near  +0.004 %, far -13.433 %
+  top0.2     near 1.039 [0.985, 1.094]  far 1.372 [1.291, 1.457]  | largest rate change near  -0.002 %, far  +0.009 %
+  top0.45    near 1.039 [0.985, 1.094]  far 1.372 [1.291, 1.457]  | largest rate change near  +0.003 %, far  +0.011 %
+  ext        near 1.039 [0.985, 1.094]  far 1.398 [1.316, 1.484]  | largest rate change near  +0.007 %, far -16.255 %
+  ext-rand2  near 1.039 [0.985, 1.094]  far 1.399 [1.316, 1.485]  | largest rate change near  +0.004 %, far -23.177 %
+  adopted    near 1.039 [0.985, 1.094]  far 1.399 [1.316, 1.485]  | largest rate change near  +0.004 %, far -23.369 %
+  fold+2e-5  near 1.014 [0.962, 1.068]  far 1.367 [1.287, 1.451]  | largest rate change near  +7.844 %, far  +1.312 %
+  fold-2e-5  near 1.064 [1.010, 1.121]  far 1.378 [1.296, 1.462]  | largest rate change near  -7.289 %, far  -1.295 %
+beta 11: 11 ensembles, 1058 late failures; unstable root q_u from -0.117 to -0.028
+  first      near 1.089 [1.017, 1.163]  far 1.145 [0.995, 1.310]
+  N8000      near 1.089 [1.017, 1.164]  far 1.145 [0.995, 1.310]  | largest rate change near  -0.003 %, far  -0.000 %
+  ql-0.4     near 1.089 [1.017, 1.163]  far 1.145 [0.995, 1.310]  | largest rate change near  +0.001 %, far  -0.004 %
+  ql-0.5     near 1.089 [1.017, 1.163]  far 1.145 [0.995, 1.310]  | largest rate change near  +0.003 %, far  -0.003 %
+  top0.2     near 1.089 [1.017, 1.163]  far 1.145 [0.995, 1.310]  | largest rate change near  -0.001 %, far  -0.000 %
+  top0.45    near 1.089 [1.017, 1.163]  far 1.145 [0.995, 1.310]  | largest rate change near  +0.002 %, far  +0.000 %
+  ext        near 1.089 [1.017, 1.163]  far 1.145 [0.995, 1.310]  | largest rate change near  +0.005 %, far  -0.002 %
+  ext-rand2  near 1.089 [1.017, 1.163]  far 1.145 [0.995, 1.310]  | largest rate change near  +0.003 %, far  -0.003 %
+  adopted    near 1.089 [1.017, 1.163]  far 1.145 [0.995, 1.310]  | largest rate change near  +0.003 %, far  -0.004 %
+  fold+2e-5  near 1.065 [0.995, 1.138]  far 1.140 [0.991, 1.304]  | largest rate change near  +4.939 %, far  +0.494 %
+  fold-2e-5  near 1.113 [1.040, 1.189]  far 1.150 [1.000, 1.316]  | largest rate change near  -4.726 %, far  -0.492 %
+beta 12: 26 ensembles, 1889 late failures; unstable root q_u from -0.192 to -0.025
+  first      near 1.044 [0.979, 1.112]  far 1.244 [1.166, 1.325]
+  N8000      near 1.044 [0.979, 1.112]  far 1.244 [1.166, 1.325]  | largest rate change near  -0.003 %, far  -0.000 %
+  ql-0.4     near 1.044 [0.979, 1.112]  far 1.273 [1.194, 1.357]  | largest rate change near  +0.001 %, far  -6.853 %
+  ql-0.5     near 1.044 [0.979, 1.112]  far 1.274 [1.194, 1.357]  | largest rate change near  +0.003 %, far  -6.975 %
+  top0.2     near 1.044 [0.979, 1.112]  far 1.244 [1.166, 1.325]  | largest rate change near  -0.001 %, far  +0.001 %
+  top0.45    near 1.044 [0.979, 1.112]  far 1.244 [1.166, 1.325]  | largest rate change near  +0.002 %, far  +0.000 %
+  ext        near 1.044 [0.979, 1.112]  far 1.277 [1.197, 1.361]  | largest rate change near  +0.005 %, far  -7.776 %
+  ext-rand2  near 1.044 [0.979, 1.112]  far 1.277 [1.197, 1.361]  | largest rate change near  +0.003 %, far  -7.776 %
+  adopted    near 1.044 [0.979, 1.112]  far 1.277 [1.197, 1.361]  | largest rate change near  +0.003 %, far  -7.777 %
+  fold+2e-5  near 1.024 [0.960, 1.091]  far 1.241 [1.163, 1.322]  | largest rate change near  +4.692 %, far  +0.505 %
+  fold-2e-5  near 1.064 [0.998, 1.133]  far 1.247 [1.169, 1.329]  | largest rate change near  -4.498 %, far  -0.503 %
+Part 2: variants of the adopted predictor
+beta 9: 25 ensembles, 1780 late failures; unstable root q_u from -0.175 to -0.022
+  adopted    near 1.053 [0.988, 1.121]  far 1.270 [1.185, 1.360]
+  N8000      near 1.053 [0.988, 1.121]  far 1.270 [1.185, 1.360]  | largest rate change near  -0.005 %, far  -0.001 %
+  ql-0.4     near 1.053 [0.988, 1.121]  far 1.270 [1.185, 1.359]  | largest rate change near  -0.002 %, far  +0.060 %
+  ql-0.7     near 1.053 [0.988, 1.121]  far 1.270 [1.185, 1.360]  | largest rate change near  +0.004 %, far  +0.000 %
+  top0.2     near 1.053 [0.988, 1.121]  far 1.270 [1.185, 1.360]  | largest rate change near  -0.002 %, far  +0.000 %
+  top0.45    near 1.053 [0.988, 1.121]  far 1.270 [1.185, 1.360]  | largest rate change near  +0.003 %, far  +0.000 %
+  rand2      near 1.053 [0.988, 1.121]  far 1.270 [1.185, 1.360]  | largest rate change near  -0.000 %, far  +0.002 %
+  cut6       near 1.053 [0.988, 1.121]  far 1.270 [1.185, 1.360]  | largest rate change near  -0.007 %, far  -0.009 %
+  first      near 1.053 [0.988, 1.121]  far 1.258 [1.173, 1.346]  | largest rate change near  -0.003 %, far  +3.331 %
+  fold+2e-5  near 1.027 [0.964, 1.094]  far 1.266 [1.181, 1.355]  | largest rate change near  +6.080 %, far  +0.650 %
+  fold-2e-5  near 1.079 [1.012, 1.148]  far 1.275 [1.189, 1.365]  | largest rate change near  -5.758 %, far  -0.646 %
+beta 10: 74 ensembles, 2463 late failures; unstable root q_u from -0.283 to -0.016
+  adopted    near 1.039 [0.985, 1.094]  far 1.399 [1.316, 1.485]
+  N8000      near 1.039 [0.985, 1.094]  far 1.399 [1.316, 1.485]  | largest rate change near  -0.007 %, far  +0.003 %
+  ql-0.4     near 1.039 [0.985, 1.094]  far 1.398 [1.316, 1.484]  | largest rate change near  -0.002 %, far  +0.697 %
+  ql-0.7     near 1.039 [0.985, 1.094]  far 1.399 [1.316, 1.485]  | largest rate change near  +0.005 %, far  -0.004 %
+  top0.2     near 1.039 [0.985, 1.094]  far 1.399 [1.316, 1.485]  | largest rate change near  -0.002 %, far  -0.002 %
+  top0.45    near 1.039 [0.985, 1.094]  far 1.399 [1.316, 1.485]  | largest rate change near  +0.003 %, far  +0.010 %
+  rand2      near 1.039 [0.985, 1.094]  far 1.399 [1.316, 1.485]  | largest rate change near  -0.000 %, far  +0.250 %
+  cut6       near 1.039 [0.985, 1.094]  far 1.399 [1.316, 1.485]  | largest rate change near  -0.032 %, far  -0.043 %
+  dx0.025    near 1.038 [0.985, 1.093]  far 1.396 [1.314, 1.482]  | largest rate change near  +1.039 %, far +17.802 %
+  first      near 1.039 [0.985, 1.094]  far 1.372 [1.291, 1.457]  | largest rate change near  -0.004 %, far +30.495 %
+  fold+2e-5  near 1.014 [0.962, 1.068]  far 1.393 [1.311, 1.479]  | largest rate change near  +7.844 %, far  +1.312 %
+  fold-2e-5  near 1.064 [1.009, 1.121]  far 1.404 [1.321, 1.490]  | largest rate change near  -7.289 %, far  -1.296 %
+beta 11: 11 ensembles, 1058 late failures; unstable root q_u from -0.117 to -0.028
+  adopted    near 1.089 [1.017, 1.163]  far 1.145 [0.995, 1.310]
+  N8000      near 1.089 [1.017, 1.164]  far 1.145 [0.995, 1.310]  | largest rate change near  -0.005 %, far  -0.001 %
+  ql-0.4     near 1.089 [1.017, 1.163]  far 1.145 [0.995, 1.310]  | largest rate change near  -0.002 %, far  -0.000 %
+  ql-0.7     near 1.089 [1.017, 1.163]  far 1.145 [0.995, 1.310]  | largest rate change near  +0.003 %, far  +0.000 %
+  top0.2     near 1.089 [1.017, 1.163]  far 1.145 [0.995, 1.310]  | largest rate change near  -0.001 %, far  -0.000 %
+  top0.45    near 1.089 [1.017, 1.163]  far 1.145 [0.995, 1.310]  | largest rate change near  +0.002 %, far  +0.000 %
+  rand2      near 1.089 [1.017, 1.163]  far 1.145 [0.995, 1.310]  | largest rate change near  +0.000 %, far  +0.001 %
+  cut6       near 1.089 [1.017, 1.164]  far 1.145 [0.995, 1.310]  | largest rate change near  -0.006 %, far  -0.005 %
+  first      near 1.089 [1.017, 1.163]  far 1.145 [0.995, 1.310]  | largest rate change near  -0.003 %, far  +0.004 %
+  fold+2e-5  near 1.065 [0.995, 1.138]  far 1.140 [0.991, 1.304]  | largest rate change near  +4.939 %, far  +0.494 %
+  fold-2e-5  near 1.113 [1.040, 1.189]  far 1.150 [1.000, 1.316]  | largest rate change near  -4.726 %, far  -0.492 %
+beta 12: 26 ensembles, 1889 late failures; unstable root q_u from -0.192 to -0.025
+  adopted    near 1.044 [0.979, 1.112]  far 1.277 [1.197, 1.361]
+  N8000      near 1.044 [0.979, 1.112]  far 1.277 [1.197, 1.361]  | largest rate change near  -0.005 %, far  -0.001 %
+  ql-0.4     near 1.044 [0.979, 1.112]  far 1.276 [1.196, 1.359]  | largest rate change near  -0.001 %, far  +0.382 %
+  ql-0.7     near 1.044 [0.979, 1.112]  far 1.277 [1.197, 1.361]  | largest rate change near  +0.003 %, far  -0.007 %
+  top0.2     near 1.044 [0.979, 1.112]  far 1.277 [1.197, 1.361]  | largest rate change near  -0.001 %, far  +0.001 %
+  top0.45    near 1.044 [0.979, 1.112]  far 1.277 [1.197, 1.361]  | largest rate change near  +0.002 %, far  +0.000 %
+  rand2      near 1.044 [0.979, 1.112]  far 1.277 [1.197, 1.361]  | largest rate change near  +0.000 %, far  +0.000 %
+  cut6       near 1.044 [0.979, 1.112]  far 1.277 [1.197, 1.361]  | largest rate change near  -0.006 %, far  -0.008 %
+  first      near 1.044 [0.979, 1.112]  far 1.244 [1.166, 1.325]  | largest rate change near  -0.003 %, far  +8.432 %
+  fold+2e-5  near 1.024 [0.960, 1.091]  far 1.274 [1.194, 1.357]  | largest rate change near  +4.692 %, far  +0.505 %
+  fold-2e-5  near 1.064 [0.998, 1.133]  far 1.281 [1.201, 1.364]  | largest rate change near  -4.498 %, far  -0.503 %
+total ensembles: 136

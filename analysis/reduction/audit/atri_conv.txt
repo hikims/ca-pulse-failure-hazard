@@ -1,0 +1,7 @@
+Second model, POST-HOC time-step check (after the fixed-rule analysis): two points, rho 2e3 (mu 0.00799) and
+rho 1e4 (mu 0.00242), at dt = 0.005 (seeds 1-3; seed 1 = the test ensemble) and dt = 0.0025 (seeds 2-3), each with mu
+measured from its own simulator fold (4.542082 and 4.542151). Late failures after t0 = 50 s, T = 1500 s.
+Output: rate per configuration, ratio dt 0.0025 / dt 0.005 with a 95 % profile interval (conditional binomial), and
+the ratio to the fixed prediction.  usage: python3 atri_conv_analyse.py -> audit/atri_conv.txt
+rho 2000 mu 0.00799: dt 0.005 (3 ensembles) n 283 r 4.831e-04 (ratio to prediction 0.593); dt 0.0025 (2 ensembles) n 186 r 4.719e-04 (ratio 0.579); rate ratio dt 0.0025 / 0.005 = 0.977 [0.811, 1.174]
+rho 10000 mu 0.00242: dt 0.005 (3 ensembles) n 333 r 6.130e-04 (ratio to prediction 0.746); dt 0.0025 (2 ensembles) n 230 r 6.331e-04 (ratio 0.771); rate ratio dt 0.0025 / 0.005 = 1.033 [0.872, 1.221]

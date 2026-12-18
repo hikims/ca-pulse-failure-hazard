@@ -1,0 +1,20 @@
+# label wall_s user_s sys_s   (Seo-103, 192 cores, 2026-12-17 09:28:21 KST)
+spde_rho100000 172.24 15136.14 0.59
+spde_rho10000 161.35 14254.82 0.85
+newton_branch 7.34 7.20 0.13
+jacobians_x23 0.72 0.59 0.12
+s0_branch 29.16 2026.35 0.33
+done
+s0_branch_1thread 24.99 24.80 0.17
+# label wall_s user_s sys_s   (Seo-103, 192 cores, 2026-12-17 14:40:46 KST)
+fold_location_hs2 107.38 2838.74 0.51
+# label wall_s user_s sys_s   (Seo-103, 2026-12-18 08:50:55 KST, load 0.00 0.00 0.00)
+ams_rho10000_mu0.020_192runs 2889.07 508601.80 5.27
+# s0_audit timing (Seo-103, 2026-12-18 09:39:26 KST, load 6.55 84.23 137.60)
+s0_audit_1core 20.61 20.26 0.32
+timing: Jacobians (23 profiles) wall 1.25 s, CPU 1.24 s; coefficients wall 19.07 s, CPU 19.05 s
+s0_audit output DIFFERS from the stored table
+# s0_audit timing (Seo-103, 2026-12-18 09:41:10 KST, load 1.24 59.33 122.91)
+s0_audit_1core 78.82 78.20 0.56
+timing: Jacobians (35 profiles) wall 1.98 s, CPU 1.96 s; coefficients wall 76.55 s, CPU 76.50 s
+s0_audit output DIFFERS from the stored table

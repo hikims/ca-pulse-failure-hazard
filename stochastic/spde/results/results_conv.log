@@ -1,0 +1,9 @@
+conv=base prof_c=1.317 alpha=14.0883 rho=100000 nrep=192 failures=165 exposure=137243.0 rate=1.2022e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+conv=base prof_c=1.337 alpha=14.0952 rho=10000 nrep=192 failures=176 exposure=107782.0 rate=1.6329e-03 Crest=0.01671 Hrest=0.99801 c0=1.3370
+conv=L prof_c=1.317 alpha=14.0883 rho=100000 nrep=192 failures=177 exposure=117538.0 rate=1.5059e-03 Crest=0.01671 Hrest=0.99801 c0=1.3170
+conv=L prof_c=1.337 alpha=14.0952 rho=10000 nrep=192 failures=180 exposure=101218.0 rate=1.7783e-03 Crest=0.01671 Hrest=0.99801 c0=1.3370
+conv=dx prof_c=1.30816667 alpha=14.0879 rho=100000 nrep=192 failures=176 exposure=121991.0 rate=1.4427e-03 Crest=0.01671 Hrest=0.99801 c0=1.3082
+conv=dx prof_c=1.33816667 alpha=14.0948 rho=10000 nrep=192 failures=177 exposure=117415.0 rate=1.5075e-03 Crest=0.01671 Hrest=0.99801 c0=1.3382
+conv=dt prof_c=1.297 alpha=14.0847 rho=100000 nrep=192 failures=177 exposure=114702.0 rate=1.5431e-03 Crest=0.01670 Hrest=0.99801 c0=1.2970
+conv=dt prof_c=1.327 alpha=14.0916 rho=10000 nrep=192 failures=175 exposure=104964.0 rate=1.6672e-03 Crest=0.01671 Hrest=0.99801 c0=1.3270
+done

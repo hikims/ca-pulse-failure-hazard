@@ -1,0 +1,41 @@
+Second model (Atri et al. 1993): predicted failure rates by the unchanged Algorithm (principal eigenvalue of the
+1-D generator with the computed branch drift, S_eff(q) and g(0)), with mu = alpha - alpha_sim, alpha_sim = the
+simulator's own fold at dt = 0.005 (atri_fold_fit.py). Only the absorbing point differs from the first model: the
+computed slow branch of this model ends at q = -0.254 (smaller slow pulses have no half-peak position), so it is
+placed at q_a = -0.24, and the reflecting boundary sits 0.3 above the fast pulse as before. Because q_a is close to
+the slow pulse when mu is large (q_a -0.20 instead of -0.24 changes ln r by 0.04 at rho 3e3, mu 0.009, and by 0.28 at
+rho 1e3, mu 0.018), the design keeps mu <= 0.012 and rho >= 2e3.
+
+  python3 atri_predict.py design  -> chooses the simulation points (predicted rates 5e-5 .. 5e-3 per s) and writes
+                                     ../../records/ATRI_PREDICTIONS.txt and ../../stochastic/spde/atri_jobs.txt (BEFORE any noisy run)
+  python3 atri_predict.py check   -> sensitivity of the predictions to the grid and the boundaries
+  python3 atri_predict.py theory  -> d ln r / d mu at the design points (full predictor and Kramers), the time step
+                                     for a 10 % rate error from the fold shift (c1 = -0.0276), the rate factor from
+                                     using the continued fold, and the fold part of the numerical budget (+-2e-5)
+                                     -> audit/atri_theory.txt
+
+rho 1e+05 mu 0.0012: ln r -15.4016; changes N 8000 -2.9e-05, q_a -0.20 -5.3e-06, q_a -0.25 +1.2e-06, top 0.2 -1.2e-05, top 0.45 +2.2e-05
+rho 3e+04 mu 0.0025: ln r -13.9243; changes N 8000 -1.4e-05, q_a -0.20 -2.3e-06, q_a -0.25 +5.6e-07, top 0.2 -5.5e-06, top 0.45 +1.0e-05
+rho 1e+04 mu 0.005: ln r -12.9733; changes N 8000 -7.1e-06, q_a -0.20 +1.1e-05, q_a -0.25 +2.8e-07, top 0.2 -2.6e-06, top 0.45 +4.9e-06
+rho 3e+03 mu 0.009: ln r -10.0455; changes N 8000 -2.9e-06, q_a -0.20 +4.0e-02, q_a -0.25 -1.9e-03, top 0.2 +4.3e-05, top 0.45 +1.8e-06
+rho 1e+03 mu 0.018: ln r -9.0803; changes N 8000 +3.0e-06, q_a -0.20 +2.8e-01, q_a -0.25 -4.4e-02, top 0.2 +2.0e-02, top 0.45 -5.1e-03
+rho 2e+03 mu 0.0057600000000004314: ln r -5.8074; changes N 8000 -1.2e-06, q_a -0.20 +2.9e-02, q_a -0.25 -2.1e-03, top 0.2 +6.8e-04, top 0.45 -4.0e-06
+rho 2e+03 mu 0.007990000000000386: ln r -7.1123; changes N 8000 -1.6e-06, q_a -0.20 +5.2e-02, q_a -0.25 -4.2e-03, top 0.2 +6.2e-04, top 0.45 -5.3e-06
+rho 2e+03 mu 0.00990000000000002: ln r -8.4182; changes N 8000 -1.9e-06, q_a -0.20 +8.1e-02, q_a -0.25 -7.2e-03, top 0.2 +6.8e-04, top 0.45 -8.3e-06
+rho 2e+03 mu 0.01161000000000012: ln r -9.7222; changes N 8000 -2.1e-06, q_a -0.20 +1.2e-01, q_a -0.25 -1.1e-02, top 0.2 +7.9e-04, top 0.45 -1.3e-05
+rho 4e+03 mu 0.0033400000000005647: ln r -5.8055; changes N 8000 -1.9e-06, q_a -0.20 +1.2e-03, q_a -0.25 -1.6e-05, top 0.2 +6.3e-06, top 0.45 +1.3e-06
+rho 4e+03 mu 0.00478999999999985: ln r -7.1148; changes N 8000 -2.5e-06, q_a -0.20 +2.8e-03, q_a -0.25 -4.6e-05, top 0.2 +3.5e-06, top 0.45 +1.1e-06
+rho 4e+03 mu 0.006009999999999849: ln r -8.4197; changes N 8000 -3.0e-06, q_a -0.20 +5.7e-03, q_a -0.25 -1.1e-04, top 0.2 +2.5e-06, top 0.45 +2.0e-06
+rho 4e+03 mu 0.007090000000000707: ln r -9.7201; changes N 8000 -3.4e-06, q_a -0.20 +9.9e-03, q_a -0.25 -2.1e-04, top 0.2 +2.1e-06, top 0.45 +2.2e-06
+rho 1e+04 mu 0.001600000000000712: ln r -5.8046; changes N 8000 -3.1e-06, q_a -0.20 -4.8e-07, q_a -0.25 +1.4e-07, top 0.2 -1.2e-06, top 0.45 +2.3e-06
+rho 1e+04 mu 0.0024199999999998667: ln r -7.1048; changes N 8000 -4.1e-06, q_a -0.20 -4.8e-07, q_a -0.25 +1.4e-07, top 0.2 -1.6e-06, top 0.45 +2.9e-06
+rho 1e+04 mu 0.0031100000000003902: ln r -8.4224; changes N 8000 -4.9e-06, q_a -0.20 -1.2e-07, q_a -0.25 +2.0e-07, top 0.2 -1.9e-06, top 0.45 +3.5e-06
+rho 1e+04 mu 0.00370999999999988: ln r -9.7273; changes N 8000 -5.7e-06, q_a -0.20 +9.1e-07, q_a -0.25 +2.8e-07, top 0.2 -2.2e-06, top 0.45 +4.0e-06
+rho 3e+04 mu 0.0006400000000006401: ln r -5.8083; changes N 8000 -5.5e-06, q_a -0.20 -9.9e-07, q_a -0.25 +2.6e-07, top 0.2 -2.3e-06, top 0.45 +4.1e-06
+rho 3e+04 mu 0.0010599999999998388: ln r -7.1077; changes N 8000 -7.4e-06, q_a -0.20 -1.3e-06, q_a -0.25 +3.1e-08, top 0.2 -3.1e-06, top 0.45 +5.7e-06
+rho 3e+04 mu 0.00140000000000029: ln r -8.3995; changes N 8000 -9.1e-06, q_a -0.20 -1.6e-06, q_a -0.25 +3.7e-07, top 0.2 -3.7e-06, top 0.45 +6.8e-06
+rho 3e+04 mu 0.001700000000000479: ln r -9.7148; changes N 8000 -1.0e-05, q_a -0.20 -1.6e-06, q_a -0.25 +6.0e-07, top 0.2 -4.1e-06, top 0.45 +7.9e-06
+rho 1e+05 mu 0.0002200000000005531: ln r -5.8232; changes N 8000 -1.0e-05, q_a -0.20 -1.9e-06, q_a -0.25 -9.6e-07, top 0.2 -4.5e-06, top 0.45 +8.5e-06
+rho 1e+05 mu 0.00042000000000008697: ln r -7.0986; changes N 8000 -1.1e-05, q_a -0.20 +1.2e-06, q_a -0.25 +4.5e-06, top 0.2 -3.6e-06, top 0.45 +1.5e-05
+rho 1e+05 mu 0.000580000000000247: ln r -8.3804; changes N 8000 -1.8e-05, q_a -0.20 -3.1e-06, q_a -0.25 +9.0e-07, top 0.2 -7.5e-06, top 0.45 +2.2e-05
+rho 1e+05 mu 0.000720000000000276: ln r -9.6967; changes N 8000 -2.1e-05, q_a -0.20 -3.7e-06, q_a -0.25 +9.7e-07, top 0.2 -8.7e-06, top 0.45 +1.6e-05

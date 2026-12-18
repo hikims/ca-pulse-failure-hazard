@@ -1,0 +1,12 @@
+# Second model (Atri et al. 1993): analysis rules, fixed on 2026-12-18 before any result of the noisy ensembles was
+# read (ensembles started on Seo-103 at 11:05; predictions in ATRI_PREDICTIONS.txt, sha256 in ATRI_PREDICTIONS.sha256).
+# The rules are those of the first model (paper, Sections "Rate estimation" and "Predictions fixed in advance").
+1. Estimator: late failures n and exposure E after t0 = 50 s, cutoff T = 1500 s; r = n / E with exact Poisson 95 % limits.
+2. Exclusion: points with more than 19 early failures (before t0) are excluded.
+3. Groups: near the fold = rho >= 1e4 (12 points), far from it = rho <= 4e3 (8 points), as for the first model.
+4. Pooled ratio = sum n / sum (r_pred E) with its 95 % profile-likelihood interval (log-likelihood drop 1.92).
+5. Success criterion (as for the beta = 11 and eps_H = 1500 tests): pooled near-fold ratio in [0.90, 1.10] whose
+   95 % interval contains 1 or comes within 0.05 of it. The far group is reported, not judged.
+6. Also reported: the constant-hazard test of Section "Exponential waiting times" (windows [50, 775) and [775, 1500)),
+   and the exponent fit of Section "The 3/2 law" over the 20 points (descriptive only).
+Fri Dec 18 11:11:50 KST 2026

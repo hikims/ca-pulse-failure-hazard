@@ -1,0 +1,19 @@
+# compiled programs
+/deterministic/pulse_simulation/pulse
+/deterministic/continuation/newton
+/stochastic/spde/spde
+/stochastic/spde/binom_test
+/stochastic/splitting/ams
+# large files that the programs regenerate (see README: "What is not stored")
+/deterministic/continuation/results/beta*/prof*/
+# but keep the seven beta = 10 pulses drawn in Figure 2
+!/deterministic/continuation/results/beta10/prof/
+/deterministic/continuation/results/beta*/jac*/*.jac
+/analysis/reduction/jac_c*.txt
+/analysis/reduction/b*/jac_c*.txt
+*.bin
+# figures and tables written by the scripts
+/paper/figures/
+/paper/tables/
+__pycache__/
+.DS_Store

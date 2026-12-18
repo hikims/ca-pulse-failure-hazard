@@ -1,0 +1,74 @@
+Numerical companions of the propositions added to the paper on 2026-12-18 (MATCOM revision).
+  1. positivity: the largest time step for which the reaction step keeps C >= 0 (Proposition: invariant region)
+  2. order of the discrete principal eigenvalue in the grid size N_q (Proposition: discrete generator)
+  3. exact first-order sensitivities of ln r to the reference fold, S_eff, g and the branch drift, by central
+     differences of the full predictor, against the Kramers values of eq. (sens)
+  4. numerical error budget of the predictor per point (B2): reference fold (+-2e-5), table interpolation, grid of
+     the generator, position of its boundaries, and (beta = 10) the eigenvalue picked by the platform
+  5. time-step expansion of the simulator's fold and the time step needed with the continued fold (B1)
+usage: python3 theory_checks.py  -> audit/theory_checks.txt (about two minutes)
+1. invariant region: largest dt with dt (beta/(2 kS) + eta_C) <= 1, and dt eta_P <= 1
+   beta 9: dt* = 0.05555   (used: 0.005)
+   beta 10: dt* = 0.05000   (used: 0.005)
+   beta 11: dt* = 0.04545   (used: 0.005)
+   beta 12: dt* = 0.04166   (used: 0.005)
+   P: dt <= 1000
+
+2. principal eigenvalue against the grid size N_q (beta = 10); error relative to the Richardson value
+   rho 1e+05 mu 0.0015: ln r = -6.586284; |error| 1.2e-02 2.9e-03 7.2e-04 1.8e-04 4.3e-05 1.1e-05; observed orders 2.00 2.01 2.01 2.05 1.98
+   rho 1e+05 mu 0.004: ln r = -13.166824; |error| 2.2e-02 5.4e-03 1.3e-03 3.4e-04 8.4e-05 2.1e-05; observed orders 2.00 2.00 2.00 2.00 2.01
+   rho 1e+04 mu 0.02: ln r = -13.657155; |error| 5.3e-03 1.3e-03 3.3e-04 8.3e-05 2.1e-05 5.6e-06; observed orders 2.00 2.00 1.99 1.97 1.91
+   rho 1e+03 mu 0.1: ln r = -14.807453; |error| 1.4e-03 3.6e-04 9.2e-05 2.6e-05 9.0e-06 6.1e-06; observed orders 1.98 1.97 1.85 1.51 0.57
+
+3-4. sensitivities d ln r / d(.) (mu; relative S, g, drift) and numerical error budget |d ln r|
+   direct ensembles, near (rho>=1e4): 74 points
+     s_mu: -3780 .. -358; s_S: 0.80 .. 32.28; s_g: -31.28 .. 0.20; s_drift: 0.93 .. 17.07
+     numerical |d ln r| (fold+interp+grid+bounds): median 0.0320, max 0.0881; parts max: fold 0.0756, interp 0.0394, grid 0.00007, bounds 0.00005; platform (beta 10) max 0.0000
+   direct ensembles, far (rho<=4e3): 68 points
+     s_mu: -652 .. -93; s_S: 2.73 .. 36.23; s_g: -35.23 .. -1.73; s_drift: 1.99 .. 21.18
+     numerical |d ln r| (fold+interp+grid+bounds): median 0.0118, max 0.0581; parts max: fold 0.0130, interp 0.0513, grid 0.00003, bounds 0.00010; platform (beta 10) max 0.1716
+   AMS points, near (rho>=1e4): 11 points
+     s_mu: -4149 .. -562; s_S: 3.33 .. 17.16; s_g: -16.16 .. -2.33; s_drift: 2.21 .. 9.45
+     numerical |d ln r| (fold+interp+grid+bounds): median 0.0380, max 0.1001; parts max: fold 0.0830, interp 0.0197, grid 0.00007, bounds 0.00006; platform (beta 10) max 0.0000
+   AMS points, far (rho<=4e3): 4 points
+     s_mu: -204 .. -137; s_S: 5.82 .. 15.88; s_g: -14.88 .. -4.82; s_drift: 3.80 .. 9.56
+     numerical |d ln r| (fold+interp+grid+bounds): median 0.0150, max 0.0246; parts max: fold 0.0041, interp 0.0204, grid 0.00001, bounds 0.00009; platform (beta 10) max 0.0229
+
+   Kramers check at the example point beta 10, rho 1e5, mu 0.0015 (X = K rho mu^1.5):
+     full predictor: s_mu -1862, s_S 2.172, s_g -1.172, s_drift 1.621
+     Kramers:        s_mu -1770, s_S 2.103, s_g -1.103, s_kappa 1.552
+
+   AMS points: observed ln(rate/pred) +- 1.96 se/rate against the numerical budget
+     rho 1e+05 mu 0.00205: ln R +0.022 +- 0.061; numerical 0.0464 (with platform 0.0464); s_mu -2217, s_S 3.33
+     rho 1e+05 mu 0.00255: ln R +0.089 +- 0.082; numerical 0.0540 (with platform 0.0540); s_mu -2535, s_S 4.61
+     rho 3e+04 mu 0.00698: ln R -0.019 +- 0.075; numerical 0.0319 (with platform 0.0319); s_mu -1296, s_S 6.30
+     rho 1e+04 mu 0.01205: ln R +0.125 +- 0.073; numerical 0.0158 (with platform 0.0158); s_mu -562, s_S 4.77
+     rho 1e+04 mu 0.01513: ln R +0.150 +- 0.113; numerical 0.0199 (with platform 0.0199); s_mu -645, s_S 6.74
+     rho 1e+03 mu 0.06282: ln R +0.552 +- 0.119; numerical 0.0087 (with platform 0.0102); s_mu -137, s_S 5.82
+     rho 1e+03 mu 0.07637: ln R +0.597 +- 0.165; numerical 0.0118 (with platform 0.0152); s_mu -155, s_S 7.88
+     rho 1e+05 mu 0.00400: ln R +0.086 +- 0.138; numerical 0.0744 (with platform 0.0744); s_mu -3320, s_S 9.13
+     rho 1e+05 mu 0.00500: ln R +0.134 +- 0.258; numerical 0.0874 (with platform 0.0874); s_mu -3759, s_S 12.80
+     rho 1e+05 mu 0.00600: ln R +0.083 +- 0.235; numerical 0.1001 (with platform 0.1001); s_mu -4149, s_S 16.85
+     rho 1e+04 mu 0.02000: ln R +0.184 +- 0.079; numerical 0.0266 (with platform 0.0266); s_mu -759, s_S 10.30
+     rho 1e+04 mu 0.02400: ln R +0.096 +- 0.320; numerical 0.0322 (with platform 0.0322); s_mu -840, s_S 13.59
+     rho 1e+04 mu 0.02800: ln R +0.320 +- 0.381; numerical 0.0380 (with platform 0.0380); s_mu -915, s_S 17.16
+     rho 1e+03 mu 0.10000: ln R +1.137 +- 0.243; numerical 0.0182 (with platform 0.0288); s_mu -183, s_S 11.96
+     rho 1e+03 mu 0.12000: ln R +1.193 +- 0.339; numerical 0.0246 (with platform 0.0475); s_mu -204, s_S 15.88
+
+   direct ensembles pooled by beta and group: ln(pooled ratio) against the largest numerical budget
+     beta 9 near: ln ratio +0.052 +- 0.063; numerical budget max 0.0637, median 0.0263
+     beta 9 far: ln ratio +0.239 +- 0.069; numerical budget max 0.0142, median 0.0100
+     beta 10 near: ln ratio +0.038 +- 0.052; numerical budget max 0.0881, median 0.0386
+     beta 10 far: ln ratio +0.336 +- 0.060; numerical budget max 0.0581, median 0.0166
+     beta 11 near: ln ratio +0.043 +- 0.046; numerical budget max 0.0595, median 0.0280
+     beta 11 far: ln ratio +0.136 +- 0.137; numerical budget max 0.0180, median 0.0150
+     beta 12 near: ln ratio +0.043 +- 0.064; numerical budget max 0.0499, median 0.0212
+     beta 12 far: ln ratio +0.245 +- 0.064; numerical budget max 0.0118, median 0.0082
+
+5. fold of the simulator against dt (beta 10)
+   differences 0.003566, 0.001787, ratio 1.996; linear slope c1 = 1.4273; quadratic fit [-0.85333333  1.4328     14.07966033]
+   Richardson (first order) 14.079671, 14.079663; second level 14.079660; continued fold 14.07940; residual 2.60e-04
+   rho 1e+05 mu 0.0015 (X 2.10): s_mu -1862; dt for a 10 % rate error with the continued fold (c1 dt |s_mu| = 0.1): 3.76e-05; rate factor from the dt = 0.005 shift alone: exp(13.8) linearised, exp(27.57) exact
+   rho 1e+05 mu 0.006 (X 16.82): s_mu -4149; dt for a 10 % rate error with the continued fold (c1 dt |s_mu| = 0.1): 1.69e-05; rate factor from the dt = 0.005 shift alone: exp(30.7) linearised, exp(39.30) exact
+   rho 1e+04 mu 0.02 (X 10.24): s_mu -759; dt for a 10 % rate error with the continued fold (c1 dt |s_mu| = 0.1): 9.23e-05; rate factor from the dt = 0.005 shift alone: exp(5.6) linearised, exp(6.17) exact
+   rho 1e+03 mu 0.1 (X 11.45): s_mu -183; dt for a 10 % rate error with the continued fold (c1 dt |s_mu| = 0.1): 3.84e-04; rate factor from the dt = 0.005 shift alone: exp(1.4) linearised, exp(1.38) exact

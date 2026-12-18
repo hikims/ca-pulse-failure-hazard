@@ -1,0 +1,8 @@
+base ../../deterministic/continuation/results/beta10/prof 14.088258 100000 
+base ../../deterministic/continuation/results/beta10/prof 14.095170 10000 
+L ../../deterministic/continuation/results/beta10/prof_dx=0.05_L=600 14.088258 100000 
+L ../../deterministic/continuation/results/beta10/prof_dx=0.05_L=600 14.095170 10000 
+dx ../../deterministic/continuation/results/beta10/prof_dx=0.025_L=300 14.087898 100000 
+dx ../../deterministic/continuation/results/beta10/prof_dx=0.025_L=300 14.094810 10000 
+dt ../../deterministic/continuation/results/beta10/prof 14.084692 100000 dt=0.0025
+dt ../../deterministic/continuation/results/beta10/prof 14.091604 10000 dt=0.0025

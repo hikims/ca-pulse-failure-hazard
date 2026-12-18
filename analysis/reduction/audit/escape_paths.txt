@@ -1,0 +1,21 @@
+rho 1e+05, mu 0.001455: 168 failures of 192; stable pulse c_s 1.2719 (peak 1.552), slow pulse c_u 1.2183 (peak 1.464); time-step speed offset -0.00738 removed
+  speed before failure (t 50 .. tfail-40): median 1.2697, 10-90 % 1.2473-1.2865; sd 0.0156
+  transverse residual ln A - ln A_b(c): calm 10/50/90 % -0.002 +0.002 +0.007; 20 time units before collapse -0.001 +0.004 +0.016
+  crossings of c_u: 159 observed, 0 unresolved (speed estimate still above c_u at t_c - W/2), 0 below c_u for the whole valid range
+  collapse t_c - tfail 10/50/90 %: -0.25 0.00 0.00; last crossing of c_u, t_x - tfail: -29.94 -18.47 -13.28 (n 159)
+  time below c_u before collapse t_c - t_x 10/50/90 %: 13.20 18.47 29.94
+  lowest speed before collapse 10/50/90 %: 0.9928 1.0043 1.0173
+rho 1e+04, mu 0.008367: 172 failures of 192; stable pulse c_s 1.3105 (peak 1.617), slow pulse c_u 1.1819 (peak 1.406); time-step speed offset -0.00750 removed
+  speed before failure (t 50 .. tfail-40): median 1.3076, 10-90 % 1.2661-1.3384; sd 0.0293
+  transverse residual ln A - ln A_b(c): calm 10/50/90 % -0.010 +0.003 +0.016; 20 time units before collapse -0.012 +0.002 +0.019
+  crossings of c_u: 150 observed, 0 unresolved (speed estimate still above c_u at t_c - W/2), 0 below c_u for the whole valid range
+  collapse t_c - tfail 10/50/90 %: 0.00 0.00 0.00; last crossing of c_u, t_x - tfail: -11.98 -7.33 -5.23 (n 150)
+  time below c_u before collapse t_c - t_x 10/50/90 %: 5.19 7.33 11.98
+  lowest speed before collapse 10/50/90 %: 0.9860 1.0039 1.0247
+rho 1e+03, mu 0.048739: 157 failures of 192; stable pulse c_s 1.4081 (peak 1.789), slow pulse c_u 1.0974 (peak 1.276); time-step speed offset -0.00786 removed
+  speed before failure (t 50 .. tfail-40): median 1.4029, 10-90 % 1.3299-1.4544; sd 0.0516
+  transverse residual ln A - ln A_b(c): calm 10/50/90 % -0.038 +0.005 +0.046; 20 time units before collapse -0.043 -0.000 +0.042
+  crossings of c_u: 128 observed, 10 unresolved (speed estimate still above c_u at t_c - W/2), 0 below c_u for the whole valid range
+  collapse t_c - tfail 10/50/90 %: 0.00 0.00 0.25; last crossing of c_u, t_x - tfail: -4.12 -2.70 -2.14 (n 128)
+  time below c_u before collapse t_c - t_x 10/50/90 %: 2.19 2.76 4.12
+  lowest speed before collapse 10/50/90 %: 0.9604 1.0125 1.0717

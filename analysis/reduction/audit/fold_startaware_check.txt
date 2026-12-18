@@ -1,0 +1,10 @@
+Check of the first model's reference folds (2026-12-18): refit the fine noise-free scans (results/foldcheck_b<B>,
+hscheme 2 and 1) with the start-aware bottleneck time t0 + (pi/2 + arctan(q0 sqrt(kappa/|mu|))) / (g sqrt(kappa |mu|)),
+q0 = c(start profile) - c*, instead of t0 + pi / (g sqrt(kappa |mu|)), which assumes a start far above the bottleneck.
+usage: python3 fold_startaware_check.py -> audit/fold_startaware_check.txt
+beta 9 hs 2: start q0 0.0497-0.0597; last fail 12.79553, first survive 12.79558; plain fit 12.795534 (t0 -17.0), start-aware 12.795534 (t0 -5.1); reference used 12.795530, aware - used +3.5e-06
+beta 9 hs 1: start q0 0.0497-0.0597; last fail 12.79553, first survive 12.79558; plain fit 12.795538 (t0 -14.9), start-aware 12.795538 (t0 -3.1); reference used 12.795530, aware - used +7.6e-06
+beta 10 hs 2: start q0 0.0621-0.0621; last fail 14.08680, first survive 14.08685; plain fit 14.086803 (t0 -14.2), start-aware 14.086803 (t0 -3.5); reference used 14.086800, aware - used +2.7e-06
+beta 10 hs 1: start q0 0.0621-0.0621; last fail 14.08680, first survive 14.08685; plain fit 14.086806 (t0 -13.1), start-aware 14.086806 (t0 -2.3); reference used 14.086800, aware - used +5.9e-06
+beta 12 hs 2: start q0 0.0650-0.0650; last fail 16.64368, first survive 16.64373; plain fit 16.643723 (t0 -14.7), start-aware 16.643723 (t0 -4.6); reference used 16.643730, aware - used -7.3e-06
+beta 12 hs 1: start q0 0.0650-0.0650; last fail 16.64368, first survive 16.64373; plain fit 16.643718 (t0 -17.3), start-aware 16.643718 (t0 -7.2); reference used 16.643730, aware - used -1.2e-05

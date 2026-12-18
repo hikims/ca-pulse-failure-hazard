@@ -1,0 +1,21 @@
+# readable layout for the project C++ (clang-format on Seo-103: /usr/bin/clang-format)
+BasedOnStyle: LLVM
+IndentWidth: 4
+ColumnLimit: 100
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+AllowShortBlocksOnASingleLine: Never
+AllowShortLambdasOnASingleLine: None
+AllowShortCaseLabelsOnASingleLine: false
+BreakBeforeBraces: Attach
+SortIncludes: false
+FixNamespaceComments: false
+ReflowComments: false
+AlignTrailingComments: true
+SpacesBeforeTrailingComments: 2
+PointerAlignment: Left
+BinPackArguments: true
+BinPackParameters: true
+SeparateDefinitionBlocks: Always
+MaxEmptyLinesToKeep: 1

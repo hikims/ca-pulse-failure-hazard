@@ -1,0 +1,16 @@
+blind_eps1500 ../../deterministic/continuation/results/eps1500/prof 1.1193 13.619622 10000 10 901 epsH=1500
+blind_eps1500 ../../deterministic/continuation/results/eps1500/prof 1.1193 13.619622 10000 10 902 epsH=1500
+blind_eps1500 ../../deterministic/continuation/results/eps1500/prof 1.1193 13.621990 10000 10 901 epsH=1500
+blind_eps1500 ../../deterministic/continuation/results/eps1500/prof 1.1193 13.621990 10000 10 902 epsH=1500
+blind_eps1500 ../../deterministic/continuation/results/eps1500/prof 1.1193 13.615901 30000 10 901 epsH=1500
+blind_eps1500 ../../deterministic/continuation/results/eps1500/prof 1.1193 13.615901 30000 10 902 epsH=1500
+blind_eps1500 ../../deterministic/continuation/results/eps1500/prof 1.1193 13.617104 30000 10 901 epsH=1500
+blind_eps1500 ../../deterministic/continuation/results/eps1500/prof 1.1193 13.617104 30000 10 902 epsH=1500
+blind_eps1500 ../../deterministic/continuation/results/eps1500/prof 1.1193 13.614157 100000 10 901 epsH=1500
+blind_eps1500 ../../deterministic/continuation/results/eps1500/prof 1.1193 13.614157 100000 10 902 epsH=1500
+blind_eps1500 ../../deterministic/continuation/results/eps1500/prof 1.1193 13.614733 100000 10 901 epsH=1500
+blind_eps1500 ../../deterministic/continuation/results/eps1500/prof 1.1193 13.614733 100000 10 902 epsH=1500
+blind_eps1500 ../../deterministic/continuation/results/eps1500/prof 1.1193 13.630659 3000 10 921 epsH=1500
+blind_eps1500 ../../deterministic/continuation/results/eps1500/prof 1.1193 13.630659 3000 10 922 epsH=1500
+blind_eps1500 ../../deterministic/continuation/results/eps1500/prof 1.1193 13.636362 3000 10 921 epsH=1500
+blind_eps1500 ../../deterministic/continuation/results/eps1500/prof 1.1193 13.636362 3000 10 922 epsH=1500

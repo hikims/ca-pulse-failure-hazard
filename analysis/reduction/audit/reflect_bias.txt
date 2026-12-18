@@ -1,0 +1,7 @@
+rest state C_r 0.016704 P_r 2104.146 H_r 0.998009; a 6.6527e-03 b 1.3275e-05; relaxation time 1/(a+b) 150.0; M 40000 cells, T 156
+rho    1000 (N    50): binomial  H_r - E[H] = -2.440e-05 +- 3.1e-05 (x rho  -0.02);  reflected CLE H_r - E[H] = +3.822e-03 +- 3.3e-05 (x rho  +3.82), of which reflections 3.259e-03
+rho    2000 (N   100): binomial  H_r - E[H] = +1.860e-05 +- 2.2e-05 (x rho  +0.04);  reflected CLE H_r - E[H] = +2.155e-03 +- 2.1e-05 (x rho  +4.31), of which reflections 1.803e-03
+rho    4000 (N   200): binomial  H_r - E[H] = -2.328e-05 +- 1.6e-05 (x rho  -0.09);  reflected CLE H_r - E[H] = +1.096e-03 +- 1.4e-05 (x rho  +4.39), of which reflections 9.329e-04
+rho   10000 (N   500): binomial  H_r - E[H] = +1.210e-05 +- 9.9e-06 (x rho  +0.12);  reflected CLE H_r - E[H] = +3.639e-04 +- 8.9e-06 (x rho  +3.64), of which reflections 3.089e-04
+rho   30000 (N  1500): binomial  H_r - E[H] = -5.550e-06 +- 5.8e-06 (x rho  -0.17);  reflected CLE H_r - E[H] = +4.373e-05 +- 5.6e-06 (x rho  +1.31), of which reflections 3.522e-05
+rho  100000 (N  5000): binomial  H_r - E[H] = +4.615e-06 +- 3.2e-06 (x rho  +0.46);  reflected CLE H_r - E[H] = +9.974e-07 +- 3.1e-06 (x rho  +0.10), of which reflections 1.560e-07

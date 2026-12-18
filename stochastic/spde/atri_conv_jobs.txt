@@ -1,0 +1,8 @@
+2000 4.550072 ../../analysis/reduction/atri/prof/prof_c1.2005.txt 0.005 2
+2000 4.550072 ../../analysis/reduction/atri/prof/prof_c1.2005.txt 0.005 3
+2000 4.550141 ../../analysis/reduction/atri/prof/prof_c1.2005.txt 0.0025 2
+2000 4.550141 ../../analysis/reduction/atri/prof/prof_c1.2005.txt 0.0025 3
+10000 4.544502 ../../analysis/reduction/atri/prof/prof_c1.1305.txt 0.005 2
+10000 4.544502 ../../analysis/reduction/atri/prof/prof_c1.1305.txt 0.005 3
+10000 4.544571 ../../analysis/reduction/atri/prof/prof_c1.1305.txt 0.0025 2
+10000 4.544571 ../../analysis/reduction/atri/prof/prof_c1.1305.txt 0.0025 3

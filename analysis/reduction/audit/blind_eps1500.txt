@@ -1,0 +1,11 @@
+16 ensembles kept, 0 dropped by the early rule []
+near rho= 10000 mu=0.006569 ensembles=2 n= 334 rate=1.630e-03 [1.46e-03, 1.81e-03] pred=1.500e-03 ratio=1.087 [0.973, 1.210]; const-S 1.751e-03 ratio 0.931
+near rho= 10000 mu=0.008937 ensembles=2 n= 193 rate=4.843e-04 [4.18e-04, 5.58e-04] pred=4.000e-04 ratio=1.211 [1.046, 1.394]; const-S 4.853e-04 ratio 0.998
+near rho= 30000 mu=0.002848 ensembles=2 n= 343 rate=1.570e-03 [1.41e-03, 1.75e-03] pred=1.500e-03 ratio=1.047 [0.939, 1.163]; const-S 1.656e-03 ratio 0.948
+near rho= 30000 mu=0.004051 ensembles=2 n= 167 rate=3.978e-04 [3.40e-04, 4.63e-04] pred=4.001e-04 ratio=0.994 [0.849, 1.157]; const-S 4.532e-04 ratio 0.878
+near rho=100000 mu=0.001104 ensembles=2 n= 339 rate=1.480e-03 [1.33e-03, 1.65e-03] pred=1.500e-03 ratio=0.987 [0.885, 1.098]; const-S 1.593e-03 ratio 0.929
+near rho=100000 mu=0.001680 ensembles=2 n= 175 rate=4.252e-04 [3.65e-04, 4.93e-04] pred=3.996e-04 ratio=1.064 [0.912, 1.234]; const-S 4.318e-04 ratio 0.985
+far  rho=  3000 mu=0.017606 ensembles=2 n= 321 rate=1.368e-03 [1.22e-03, 1.53e-03] pred=1.000e-03 ratio=1.368 [1.223, 1.526]; const-S 1.314e-03 ratio 1.041 -> outside [S_eff rule, const S]
+far  rho=  3000 mu=0.023309 ensembles=2 n= 135 rate=2.988e-04 [2.51e-04, 3.54e-04] pred=2.000e-04 ratio=1.494 [1.253, 1.769]; const-S 2.833e-04 ratio 1.055 -> outside [S_eff rule, const S]
+NEAR pooled: n=1551, SPDE/predicted 1.055 [1.003, 1.109] -> criterion MET
+FAR pooled: n=456, SPDE/predicted 1.403 [1.277, 1.538] -> inside the expected [1.1, 1.5]

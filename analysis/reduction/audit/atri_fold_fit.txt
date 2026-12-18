@@ -1,0 +1,14 @@
+Second model (Atri et al. 1993): fold of the simulator from the noise-free fine scans (stochastic/spde/run_atri_fine.sh),
+as for the first model (Section "Reference fold"), with g, kappa at the fold (s0branch_atri.txt, Newton branch) fixed.
+The runs start from the Newton profile at c = 1.0605, only q0 = 0.0063 above the fold speed, so the passage through the
+bottleneck of q' = g (mu - kappa q^2), mu < 0, from q0 takes (pi/2 + arctan(q0 sqrt(kappa/|mu|))) / (g sqrt(kappa |mu|))
+rather than the full pi / (g sqrt(kappa |mu|)); the fit uses this start-aware form (t0 and alpha_sim free), and also
+the plain form t0 + A / sqrt(alpha_sim - alpha) with A = pi/(g sqrt(kappa)) and with A free, for comparison.
+The largest failing and the smallest surviving alpha bracket the fold. Also the time-step expansion of the fold.
+usage: python3 atri_fold_fit.py -> audit/atri_fold_fit.txt
+g(0) 2.0996, kappa 0.4436, Newton fold 4.542194, A = pi/(g sqrt(kappa)) = 2.2465
+dt 0.005: failing up to 4.54204, surviving from 4.54208; start-aware fit: fold 4.542082 +- 1.5e-07, t0 -3.5, rms residual 0.43; plain, A fixed: fold 4.542105 (t0 -54.7); plain, A free: fold 4.542073, A 1.399; start-aware with g sqrt(kappa) free: 1.4354 +- 0.0066 (theory 1.3985), fold 4.542080
+dt 0.0025: failing up to 4.54212, surviving from 4.54216; start-aware fit: fold 4.542151 +- 9.6e-08, t0 -2.9, rms residual 0.47; plain, A fixed: fold 4.542167 (t0 -54.8); plain, A free: fold 4.542144, A 1.438; start-aware with g sqrt(kappa) free: 1.4259 +- 0.0066 (theory 1.3985), fold 4.542150
+dt 0.00125: failing up to 4.54216, surviving from 4.54220; start-aware fit: fold 4.542185 +- 3.7e-08, t0 -2.8, rms residual 0.25; plain, A fixed: fold 4.542199 (t0 -55.2); plain, A free: fold 4.542180, A 1.473; start-aware with g sqrt(kappa) free: 1.4098 +- 0.0033 (theory 1.3985), fold 4.542185
+fold against dt: slope c1 = -0.0276, extrapolation to dt -> 0 4.542220; Newton 4.542194; difference +2.6e-05
+differences -6.90e-05 (dt 0.005 -> 0.0025), -3.47e-05 (0.0025 -> 0.00125)

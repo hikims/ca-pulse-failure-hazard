@@ -1,0 +1,97 @@
+rho=  1000 mu=0.1000 early=191 late=  1 r=5.00e-01  halves 1/0: 5.00e-01 nan
+rho=  1000 mu=0.1145 early=169 late= 23 r=8.52e-02  halves 23/0: 8.52e-02 nan
+rho=  1000 mu=0.1291 early= 89 late=103 r=3.53e-02  halves 103/0: 3.53e-02 nan
+rho=  1000 mu=0.1436 early= 29 late=163 r=1.29e-02  halves 163/0: 1.29e-02 nan
+rho=  1000 mu=0.1582 early=  8 late=181 r=4.32e-03  halves 166/15: 4.31e-03 4.40e-03
+rho=  1000 mu=0.1727 early=  1 late=122 r=1.02e-03  halves 68/54: 9.07e-04 1.20e-03
+rho=  1000 mu=0.1873 early=  0 late= 16 r=9.09e-05  halves 4/12: 4.44e-05 1.40e-04
+rho=  1000 mu=0.2018 early=  0 late=  1 r=5.50e-06  halves 1/0: 1.10e-05 0.00e+00
+rho=  1000 mu=0.2164 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho=  1000 mu=0.2309 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho=  1000 mu=0.2454 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho=  1000 mu=0.2600 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho=  2000 mu=0.0500 early=172 late= 20 r=2.02e-01  halves 20/0: 2.02e-01 nan
+rho=  2000 mu=0.0600 early=115 late= 77 r=3.89e-02  halves 77/0: 3.89e-02 nan
+rho=  2000 mu=0.0700 early= 37 late=155 r=1.72e-02  halves 155/0: 1.72e-02 nan
+rho=  2000 mu=0.0800 early= 17 late=175 r=5.51e-03  halves 167/8: 5.39e-03 1.00e-02
+rho=  2000 mu=0.0900 early=  2 late=121 r=1.07e-03  halves 84/37: 1.17e-03 9.03e-04
+rho=  2000 mu=0.1000 early=  0 late= 35 r=2.11e-04  halves 18/17: 2.06e-04 2.16e-04
+rho=  2000 mu=0.1100 early=  0 late=  2 r=1.10e-05  halves 0/2: 0.00e+00 2.20e-05
+rho=  2000 mu=0.1200 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho=  2000 mu=0.1300 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho=  2000 mu=0.1400 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho=  2000 mu=0.1500 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho=  2000 mu=0.1600 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho=  4000 mu=0.0200 early=146 late= 46 r=9.60e-02  halves 46/0: 9.60e-02 nan
+rho=  4000 mu=0.0273 early= 85 late=107 r=4.41e-02  halves 107/0: 4.41e-02 nan
+rho=  4000 mu=0.0345 early= 30 late=162 r=1.24e-02  halves 162/0: 1.24e-02 nan
+rho=  4000 mu=0.0418 early=  6 late=177 r=3.00e-03  halves 144/33: 2.92e-03 3.42e-03
+rho=  4000 mu=0.0491 early=  1 late= 61 r=3.98e-04  halves 31/30: 3.70e-04 4.32e-04
+rho=  4000 mu=0.0564 early=  0 late=  2 r=1.10e-05  halves 1/1: 1.10e-05 1.11e-05
+rho=  4000 mu=0.0636 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho=  4000 mu=0.0709 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho=  4000 mu=0.0782 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho=  4000 mu=0.0854 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho=  4000 mu=0.0927 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho=  4000 mu=0.1000 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho= 10000 mu=0.0030 early=139 late= 53 r=7.40e-02  halves 53/0: 7.40e-02 nan
+rho= 10000 mu=0.0073 early= 73 late=119 r=2.74e-02  halves 119/0: 2.74e-02 nan
+rho= 10000 mu=0.0115 early= 27 late=165 r=8.73e-03  halves 161/4: 8.67e-03 1.18e-02
+rho= 10000 mu=0.0158 early=  5 late=150 r=1.68e-03  halves 101/49: 1.63e-03 1.79e-03
+rho= 10000 mu=0.0201 early=  1 late= 50 r=3.23e-04  halves 28/22: 3.38e-04 3.06e-04
+rho= 10000 mu=0.0244 early=  0 late=  1 r=5.50e-06  halves 1/0: 1.10e-05 0.00e+00
+rho= 10000 mu=0.0286 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho= 10000 mu=0.0329 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho= 10000 mu=0.0372 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho= 10000 mu=0.0414 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho= 10000 mu=0.0457 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho= 10000 mu=0.0500 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho= 30000 mu=0.0000 early= 67 late=125 r=2.11e-02  halves 125/0: 2.11e-02 nan
+rho= 30000 mu=0.0027 early= 12 late=178 r=4.86e-03  halves 160/18: 4.85e-03 4.92e-03
+rho= 30000 mu=0.0054 early=  1 late= 81 r=5.80e-04  halves 46/35: 5.78e-04 5.82e-04
+rho= 30000 mu=0.0082 early=  0 late=  5 r=2.77e-05  halves 1/4: 1.10e-05 4.46e-05
+rho= 30000 mu=0.0109 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho= 30000 mu=0.0136 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho= 30000 mu=0.0164 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho= 30000 mu=0.0191 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho= 30000 mu=0.0218 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho= 30000 mu=0.0245 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho= 30000 mu=0.0273 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+rho= 30000 mu=0.0300 early=  0 late=  0 r=0.00e+00  halves 0/0: 0.00e+00 0.00e+00
+
+rare-event points used: 3
+P=1.0: lnr0=-8.73 K=0.339 delta=240.2 (fold shift delta/rho)  rms=0.367
+P=1.25: lnr0=-8.73 K=0.22 delta=203.8 (fold shift delta/rho)  rms=0.367
+P=1.5: lnr0=-8.73 K=1.78 delta=214.5 (fold shift delta/rho)  rms=0.367
+P=1.75: lnr0=-8.73 K=19.2 delta=224.2 (fold shift delta/rho)  rms=0.367
+P=2.0: lnr0=-8.73 K=48.2 delta=212.2 (fold shift delta/rho)  rms=0.367
+free exponent: lnr0=-8.63 K=4.28e+03 delta=596.9 P=0.873
+
+=== rare-event fit with rows: late >= 3 and early failures <= 10 % ===
+  rho=  1000 mu=0.1582 r=4.32e-03 (late 181, early 8)
+  rho=  1000 mu=0.1727 r=1.02e-03 (late 122, early 1)
+  rho=  1000 mu=0.1873 r=9.09e-05 (late 16, early 0)
+  rho=  2000 mu=0.0800 r=5.51e-03 (late 175, early 17)
+  rho=  2000 mu=0.0900 r=1.07e-03 (late 121, early 2)
+  rho=  2000 mu=0.1000 r=2.11e-04 (late 35, early 0)
+  rho=  4000 mu=0.0418 r=3.00e-03 (late 177, early 6)
+  rho=  4000 mu=0.0491 r=3.98e-04 (late 61, early 1)
+  rho= 10000 mu=0.0158 r=1.68e-03 (late 150, early 5)
+  rho= 10000 mu=0.0201 r=3.23e-04 (late 50, early 1)
+  rho= 30000 mu=0.0027 r=4.86e-03 (late 178, early 12)
+  rho= 30000 mu=0.0054 r=5.80e-04 (late 81, early 1)
+  rho= 30000 mu=0.0082 r=2.77e-05 (late 5, early 0)
+P=1.0: lnr0=-5.33 K=0.05897 delta=151.3  rms(ln r)=0.733
+P=1.25: lnr0=-5.71 K=0.2057 delta=159.6  rms(ln r)=0.691
+P=1.5: lnr0=-5.76 K=0.6115 delta=159.6  rms(ln r)=0.844
+P=1.75: lnr0=-5.81 K=1.656 delta=159.1  rms(ln r)=1.060
+P=2.0: lnr0=-5.86 K=4.114 delta=158.1  rms(ln r)=1.238
+free P: lnr0=-5.70 K=0.1463 delta=159.6 P=1.176  rms=0.685
+rms vs P: 0.75:1.807  1.00:0.733  1.25:0.691  1.50:0.844  1.75:1.060  2.00:1.238  2.25:1.355  2.50:1.428
+no shift: lnr0=-6.21 K=0.3177 P=4.000  rms=1.788
+per-rho slope d ln r / d mu:
+  rho=  1000:   -132.7   slope/rho^(2/3)=-1.33  slope/rho^(1/2)=-4.20
+  rho=  2000:   -163.1   slope/rho^(2/3)=-1.03  slope/rho^(1/2)=-3.65
+  rho=  4000:   -278.1   slope/rho^(2/3)=-1.10  slope/rho^(1/2)=-4.40
+  rho= 10000:   -386.0   slope/rho^(2/3)=-0.83  slope/rho^(1/2)=-3.86
+  rho= 30000:   -948.3   slope/rho^(2/3)=-0.98  slope/rho^(1/2)=-5.48

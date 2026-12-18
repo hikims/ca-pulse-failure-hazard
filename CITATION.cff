@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper and this repository."
+title: "Code and numerical results for: Predicting noise-induced failure of calcium pulses from deterministic computations: a normal-form hazard validated against channel-level and rare-event simulations"
+abstract: "C++ programs, Python analysis and figure scripts and stored numerical results for a study of noise-induced failure of travelling IP3/Ca2+ pulses near a fold: Newton continuation of the pulse branch, normal-form coefficients from deterministic computations, the hazard of the normal form, channel-level stochastic PDE simulations with binomial channel updates, and adaptive multilevel splitting for rates down to 1e-9."
+authors:
+  - family-names: Kim
+    given-names: Minsoo
+    affiliation: "Major of Data Science, Korea Maritime & Ocean University, Busan, Republic of Korea"
+    orcid: "https://orcid.org/0009-0003-6939-2364"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: MIT
+repository-code: "https://github.com/hikims/ca-pulse-failure-hazard"
+keywords:
+  - stochastic partial differential equation
+  - channel noise
+  - travelling pulse
+  - fold bifurcation
+  - calcium waves
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Kim
+      given-names: Minsoo
+  title: "Predicting noise-induced failure of calcium pulses from deterministic computations: a normal-form hazard validated against channel-level and rare-event simulations"
+  status: in-preparation
+  year: 2026

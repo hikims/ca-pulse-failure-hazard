@@ -1,0 +1,11 @@
+POST-HOC probe (2026-12-18, after the second-model ensembles): how flat is the slow-mode noise spectrum over the
+frequencies of the slow mode itself? For a pulse section q, R(omega) = (omega^2 + gamma^2) Phi_v(omega) rho / S_eff,
+with gamma = -lambda1(q) and S_eff the zero-frequency value of eq. (seff) (same position functional, same cells).
+R = 1 for all omega means white noise for the slow mode (the closure of the paper); R < 1 at omega ~ gamma means
+low-pass (coloured) noise, which weakens the noise felt along an escape path of duration ~ 1/gamma.
+usage: python3 colour_probe.py (first model, beta 10);  MODEL=atri python3 colour_probe.py -> audit/colour_probe_*.txt
+model atri; R(omega) at omega / gamma = 0.25 0.5 1 2
+q +0.0163 gamma 0.0306 S_eff 3.1255 (table 3.1256): R = 1.000 1.000 0.999 0.995
+q +0.0563 gamma 0.1040 S_eff 3.1856 (table 3.1856): R = 0.999 0.994 0.979 0.930
+q +0.0963 gamma 0.1753 S_eff 3.2776 (table 3.2776): R = 0.995 0.982 0.934 0.843
+q +0.1463 gamma 0.2609 S_eff 3.4479 (table 3.4479): R = 0.989 0.957 0.860 0.867

@@ -1,0 +1,48 @@
+beta 9: 25 ensembles (selected at t0 = 50), mu 0.00092-0.06796
+  t0    25: near 1.022 [0.959, 1.087] (n 994)  far 1.259 [1.175, 1.348] (n 836)
+  t0    50: near 1.053 [0.988, 1.121] (n 968)  far 1.270 [1.184, 1.361] (n 812)
+  t0   100: near 1.064 [0.995, 1.137] (n 871)  far 1.274 [1.184, 1.368] (n 754)
+  t0   200: near 1.055 [0.978, 1.137] (n 687)  far 1.325 [1.227, 1.430] (n 669)
+  early <= 9   : 23 ensembles, near 1.035 [0.964, 1.109]  far 1.336 [1.235, 1.442]
+  early <= 19  : 25 ensembles, near 1.053 [0.988, 1.121]  far 1.270 [1.184, 1.361]
+  early <= 39  : 26 ensembles, near 1.053 [0.988, 1.121]  far 1.262 [1.183, 1.344]
+  early <= None: 26 ensembles, near 1.053 [0.988, 1.121]  far 1.262 [1.183, 1.344]
+  exponent (prefactor mu^0.0): p = 1.506 [1.477, 1.535], 0 zero-failure ensembles; fold +2e-5: 1.507, -2e-5: 1.506
+  exponent (prefactor mu^0.5): p = 1.486 [1.459, 1.513], 0 zero-failure ensembles; fold +2e-5: 1.486, -2e-5: 1.487
+  bootstrap (1000): p 1.486 [1.458, 1.511]; near ratio [0.980, 1.122]; far ratio [1.178, 1.375]
+beta 10: 74 ensembles (selected at t0 = 50), mu 0.00055-0.20055
+  t0    25: near 1.008 [0.957, 1.062] (n 1441)  far 1.394 [1.313, 1.480] (n 1079)
+  t0    50: near 1.039 [0.985, 1.094] (n 1404)  far 1.399 [1.316, 1.486] (n 1059)
+  t0   100: near 1.054 [0.997, 1.114] (n 1278)  far 1.395 [1.310, 1.484] (n 1011)
+  t0   200: near 1.045 [0.983, 1.111] (n 1036)  far 1.399 [1.310, 1.492] (n 928)
+  early <= 9   : 71 ensembles, near 1.020 [0.961, 1.081]  far 1.406 [1.316, 1.501]
+  early <= 19  : 74 ensembles, near 1.039 [0.985, 1.094]  far 1.399 [1.316, 1.486]
+  early <= 39  : 77 ensembles, near 1.023 [0.973, 1.075]  far 1.333 [1.264, 1.406]
+  early <= None: 82 ensembles, near 1.022 [0.975, 1.070]  far 1.306 [1.245, 1.369]
+  exponent (prefactor mu^0.0): p = 1.500 [1.481, 1.518], 31 zero-failure ensembles; fold +2e-5: 1.499, -2e-5: 1.500
+  exponent (prefactor mu^0.5): p = 1.469 [1.451, 1.486], 31 zero-failure ensembles; fold +2e-5: 1.467, -2e-5: 1.470
+  bootstrap (1000): p 1.468 [1.452, 1.485]; near ratio [0.989, 1.096]; far ratio [1.318, 1.484]
+beta 11: 11 ensembles (selected at t0 = 50), mu 0.00161-0.03110
+  t0    25: near 1.074 [1.004, 1.148] (n 873)  far 1.132 [0.983, 1.297] (n 208)
+  t0    50: near 1.089 [1.017, 1.164] (n 854)  far 1.145 [0.994, 1.314] (n 204)
+  t0   100: near 1.080 [1.006, 1.158] (n 788)  far 1.118 [0.963, 1.290] (n 187)
+  t0   200: near 1.083 [1.003, 1.167] (n 683)  far 1.124 [0.960, 1.309] (n 166)
+  early <= 9   : 11 ensembles, near 1.089 [1.017, 1.164]  far 1.145 [0.994, 1.314]
+  early <= 19  : 11 ensembles, near 1.089 [1.017, 1.164]  far 1.145 [0.994, 1.314]
+  early <= 39  : 11 ensembles, near 1.089 [1.017, 1.164]  far 1.145 [0.994, 1.314]
+  early <= None: 11 ensembles, near 1.089 [1.017, 1.164]  far 1.145 [0.994, 1.314]
+  exponent (prefactor mu^0.0): p = 1.538 [1.464, 1.608], 0 zero-failure ensembles; fold +2e-5: 1.538, -2e-5: 1.538
+  exponent (prefactor mu^0.5): p = 1.523 [1.455, 1.588], 0 zero-failure ensembles; fold +2e-5: 1.523, -2e-5: 1.524
+  bootstrap (1000): p 1.524 [1.455, 1.589]; near ratio [1.020, 1.164]; far ratio [0.991, 1.308]
+beta 12: 26 ensembles (selected at t0 = 50), mu 0.00130-0.09020
+  t0    25: near 1.033 [0.970, 1.099] (n 996)  far 1.278 [1.199, 1.361] (n 978)
+  t0    50: near 1.044 [0.979, 1.112] (n 951)  far 1.277 [1.197, 1.362] (n 938)
+  t0   100: near 1.043 [0.974, 1.116] (n 849)  far 1.280 [1.196, 1.368] (n 865)
+  t0   200: near 1.061 [0.983, 1.143] (n 686)  far 1.313 [1.221, 1.411] (n 749)
+  early <= 9   : 21 ensembles, near 1.038 [0.959, 1.123]  far 1.380 [1.260, 1.508]
+  early <= 19  : 26 ensembles, near 1.044 [0.979, 1.112]  far 1.277 [1.197, 1.362]
+  early <= 39  : 26 ensembles, near 1.044 [0.979, 1.112]  far 1.277 [1.197, 1.362]
+  early <= None: 26 ensembles, near 1.044 [0.979, 1.112]  far 1.277 [1.197, 1.362]
+  exponent (prefactor mu^0.0): p = 1.502 [1.472, 1.531], 0 zero-failure ensembles; fold +2e-5: 1.502, -2e-5: 1.502
+  exponent (prefactor mu^0.5): p = 1.484 [1.457, 1.511], 0 zero-failure ensembles; fold +2e-5: 1.483, -2e-5: 1.484
+  bootstrap (1000): p 1.483 [1.454, 1.512]; near ratio [0.979, 1.116]; far ratio [1.197, 1.362]
